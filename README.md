@@ -1,5 +1,7 @@
 # MPC Sample Secrets
 
+[![Site check](https://github.com/c1t1zen1/MPC-Sample-Secrets/actions/workflows/site-check.yml/badge.svg)](https://github.com/c1t1zen1/MPC-Sample-Secrets/actions/workflows/site-check.yml) [![Live site](https://img.shields.io/website?url=https%3A%2F%2Fc1t1zen1.github.io%2FMPC-Sample-Secrets%2F&label=live%20site)](https://c1t1zen1.github.io/MPC-Sample-Secrets/) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+
 **The MPC Sample Secret Guidebook Bible** is an unofficial, community-sourced living record of the Akai MPC Sample (model AC50). It covers every control, every shortcut, the settings people forget, and the hacking scene that has grown around the box.
 
 **Live site: https://c1t1zen1.github.io/MPC-Sample-Secrets/**
