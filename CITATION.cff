@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you reference this guide, please cite it as below."
+title: "MPC Sample Secrets: the MPC Sample Secret Guidebook Bible"
+type: software
+authors:
+  - alias: c1t1zen1
+    website: "https://c1t1zen.com"
+repository-code: "https://github.com/c1t1zen1/MPC-Sample-Secrets"
+url: "https://c1t1zen1.github.io/MPC-Sample-Secrets/"
+license: CC-BY-4.0
+keywords:
+  - akai
+  - mpc-sample
+  - sampler
+  - midi
+  - music-production
