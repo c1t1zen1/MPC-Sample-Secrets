@@ -90,7 +90,7 @@
       d += (i ? "L" : "M") + x + " " + (178 - amp).toFixed(1);
       d2 = "L" + x + " " + (178 + amp).toFixed(1) + d2;
     }
-    return d + d2.replace(/^L/, "L") + "Z";
+    return d + d2 + "Z";
   }
 
   function device() {
