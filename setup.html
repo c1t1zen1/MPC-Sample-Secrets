@@ -106,6 +106,7 @@
               <li>Got a file already? <b>Manual Firmware Upload</b> on the same page. The inMusic Software Center also works.</li>
             </ol>
             <p class="small faint">Sources <a class="src" data-s="fw"></a><a class="src" data-s="man13"></a></p>
+            <div class="callout small" style="margin-top:8px"><b>Updating to 1.4.0?</b>Akai's own known issue: the web updater at <code>mpc-sample.local</code> may not detect 1.4. For 1.4 Akai now recommends the desktop updater on Windows 10/11 and macOS (update mode, below). On iOS, download the <code>.img</code> first, then use <b>Manual Firmware Upload</b>. <a class="src" data-s="rn14"></a><a class="src" data-s="fw"></a></div>
           </div>
           <div class="card red rv">
             <h3>Update mode (desktop updater) <span class="badge b-official">official</span></h3>
@@ -137,8 +138,10 @@ xdg-open http://192.168.155.1/</pre>
             <tr><td class="n">1.2.1</td><td>Spring 2026</td><td>Follow-up maintenance release; no public notes found.</td><td><a class="src" data-s="cdm"></a></td></tr>
             <tr><td class="n">1.3.0</td><td>13 Apr 2026</td><td><b>Normalize</b> (SHIFT + B2 in Trim) · <b>Knob Takeover</b> modes (SHIFT + PAD 8); knobs/Knob FX now default to Scaled · fixes: attack after recording now 2 (was 0), internal mic recording in stereo after power cycle, Loop Lock not reset on clear, missing "insufficient space" on full SD, shutdown crash with corrupt temp project</td><td><a class="src" data-s="rn13"></a></td></tr>
             <tr><td class="n">1.3.0.12</td><td>build snapshot 2 Apr 2026</td><td>The full build number found inside the 1.3.0 updater by reverse engineers.</td><td><a class="src" data-s="refw"></a></td></tr>
+            <tr><td class="n">1.4.0</td><td>24 Nov 2026</td><td><b>Dev Enhancements (Beta)</b>: community Knob FX built with Akai's MIT-licensed Plugin Builder SDK, Developer Mode (SSH over USB), remote screen + audio, screenshots · <b>Flatten Pad</b> (SHIFT + B3 in Sample mode) prints Knob FX into the sample · <b>19 scales</b> for 16-Level Tune (hold 16 LEVELS + ENCODER) · auto-play when recording to sequence length (looper style) · browser preview volume (SHIFT + K3) · Step Edit preview (B2) · <b>Usage Monitor</b> and an 80% RAM warning · MIDI Config grouped under headings · simpler numbered sample names · fixes: Flex Beat glitches with external sync, Color Compressor clicks, multi-pad recording, long-name crash, duplicate Flex Beat items, PAD BANK light. Build number not published.</td><td><a class="src" data-s="rn14"></a><a class="src" data-s="man14"></a><a class="src" data-s="fader14"></a></td></tr>
           </tbody></table></div>
-        <div class="callout small rv"><b>Known issue (1.2 → 1.3)</b>Flex Beat can glitch while you change tempo. Workaround from Akai: set Flex Beat to 100% dry before touching BPM. <a class="src" data-s="rn13"></a></div>
+        <div class="callout small rv"><b>Known issue (1.2 → 1.3, fixed in 1.4)</b>Flex Beat can glitch while you change tempo. Workaround from Akai on 1.3: set Flex Beat to 100% dry before touching BPM. 1.4.0 fixes the external-sync glitches. <a class="src" data-s="rn13"></a><a class="src" data-s="rn14"></a></div>
+        <div class="callout small rv"><b>Known issues in 1.4.0</b>"Disk Too Slow" when you scrub a long sample during playback · a sequence copied quickly may start muted · the web updater may not detect 1.4 · OS mods built on the 1.3 binary must be rebuilt for 1.4. <a class="src" data-s="rn14"></a></div>
       </section>
 
       <section id="usb" class="section">

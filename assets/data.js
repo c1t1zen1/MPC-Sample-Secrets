@@ -1,13 +1,25 @@
 /* MPC SAMPLE // SECRET GUIDEBOOK BIBLE — data layer.
    One source of truth for sources, the shortcut codex, FX tables and the search index.
-   Last sync: 2026-10-26 · firmware 1.3.0 (build 1.3.0.12) · manual v1.3.0 RevA */
+   Last sync: 2026-11-29 · firmware 1.4.0 · manual v1.4.0 RevA */
 
 window.MPC = window.MPC || {};
 
-MPC.SYNC = { date: "2026-10-26", fw: "1.3.0", build: "1.3.0.12", manual: "v1.3.0 (RevA)" };
+MPC.SYNC = { date: "2026-11-29", fw: "1.4.0", build: "1.4.0", manual: "v1.4.0 (RevA)", next: "late December 2026" };
 
 /* ---------- sources: key -> {t,u,k} (k = official|verified|community|experimental|press|video) ---------- */
 MPC.SRC = {
+  man14: { t: "User Guide v1.4.0 (RevA)", u: "https://cdn.inmusicbrands.com/akai/sample/MPC%20Sample%20-%20User%20Guide%20-%20v1.4.0%20(RevA).pdf", k: "official" },
+  rn14: { t: "Firmware 1.4.0 Release Notes", u: "https://cdn.inmusicbrands.com/akai/sample/MPC%20Sample%201.4.0%20Release%20Notes.pdf", k: "official" },
+  devfaq: { t: "Akai FAQ: 1.4 Dev Enhancements (Beta)", u: "https://support.akaipro.com/en/support/solutions/articles/69000885361-mpc-sample-1-4-dev-enhancements-beta-frequently-asked-questions", k: "official" },
+  ampsim: { t: "Akai: unlock the built-in guitar Amp Sim", u: "https://support.akaipro.com/en/support/solutions/articles/69000881731-mpc-sample-unlock-the-inbuilt-guitar-amp-sim", k: "official" },
+  stems: { t: "Akai: export stems through MPC 3", u: "https://support.akaipro.com/en/support/solutions/articles/69000880130-mpc-sample-exporting-projects-through-mpc-3-for-stems", k: "official" },
+  inmusicgh: { t: "inMusic on GitHub (inmusic-software)", u: "https://github.com/inmusic-software", k: "official" },
+  az0x: { t: "inmusic-software/az0x-open-source (GPL/LGPL components)", u: "https://github.com/inmusic-software/az0x-open-source", k: "official" },
+  sdk: { t: "MPC Plugin Builder SDK (inmusic-software)", u: "https://github.com/inmusic-software/mpc-plugin-builder-sdk", k: "official" },
+  remotescreen: { t: "mpc-remote-screen (inmusic-software)", u: "https://github.com/inmusic-software/mpc-remote-screen", k: "official" },
+  edisksd: { t: "edisksd disk daemon (inmusic-software, LGPL-2.1)", u: "https://github.com/inmusic-software/edisksd", k: "official" },
+  mpc3101: { t: "MPC 3.10.1 Release Notes (Developer mode, SDK)", u: "https://cdn.inmusicbrands.com/Software/MPC/MOPN4PCOPEN/MPC%203.10.1%20-%20Release%20Notes.pdf", k: "official" },
+  namm27: { t: "inMusic at NAMM 2027 (Creator Lab)", u: "https://www.inmusicbrands.com/namm2027/", k: "official" },
   man13: { t: "User Guide v1.3.0 (RevA)", u: "https://cdn.inmusicbrands.com/akai/sample/MPC%20Sample%20-%20User%20Guide%20-%20v1.3.0%20(RevA).pdf", k: "official" },
   man10: { t: "User Guide v1.0 (launch)", u: "https://cdn.inmusicbrands.com/akai/sample/MPC%20Sample%20-%20User%20Guide%20-%20v1.0.pdf", k: "official" },
   manB: { t: "User Guide v1.0 RevB", u: "https://cdn.inmusicbrands.com/akai/sample/MPC%20Sample%20-%20User%20Guide%20-%20v1.0%20(RevB).pdf", k: "official" },
@@ -35,6 +47,16 @@ MPC.SRC = {
   boing: { t: "Boing Boing: a simpler groovebox on the go", u: "https://boingboing.net/2026/03/30/akais-mpc-sample-is-simpler-groovebox-on-the-go.html", k: "press" },
   rekkerd: { t: "Rekkerd launch post", u: "https://rekkerd.org/akai-launches-mpc-sample-compact-all-in-one-sampler/", k: "press" },
   dubspot: { t: "Dubspot: MPC Sample overview", u: "https://blog.dubspot.com/akai-mpc-sample", k: "press" },
+  fader14: { t: "The FADER: firmware 1.4 opens the Sample to community effects", u: "https://www.thefader.com/2026/11/24/akais-mpc-sample-firmware-14-opens-the-sampler-to-community-built-effects", k: "press" },
+  sonic14: { t: "Sonicstate: Akai updates MPC Sample", u: "https://sonicstate.com/news/2026/11/25/akai-professional-updates-mpc-sample/", k: "press" },
+  sonic3101: { t: "Sonicstate: Akai's new MPC OS opens up all models", u: "https://sonicstate.com/news/2026/11/12/adc26-akais-new-mpc-os-opens-up-all-models/", k: "press" },
+  cdmnamm: { t: "CDM: inMusic opens up for NAMM", u: "https://cdm.link/inmusic-opens-up-for-namm/", k: "press" },
+  synthkey: { t: "Synth Anatomy: SampleKey teaser and open firmware", u: "https://synthanatomy.com/2026/10/akai-samplekey-the-keyboard-sampler-sibling-of-the-mpc-sample-with-open-firmware.html", k: "press" },
+  mrkey: { t: "MusicRadar: Sample Key teaser", u: "https://www.musicradar.com/music-tech/akai-kicks-back-sample-key-teaser-lands-a-day-after-behringers-open-source-kick", k: "press" },
+  mrsdk: { t: "MusicRadar: vibe-code plugins with Akai's official SDK", u: "https://www.musicradar.com/music-tech/you-can-now-vibe-code-plugins-for-your-mpc-with-the-help-of-akais-official-sdk", k: "press" },
+  synthtopia3101: { t: "Synthtopia: Akai opens MPC 3 to vibe coding", u: "https://www.synthtopia.com/content/2026/11/12/akai-opens-mpc-3-to-vibe-coding-with-latest-update/", k: "press" },
+  synthtopiaLab: { t: "Synthtopia: inMusic Creator Lab at NAMM 2027", u: "https://www.synthtopia.com/content/2026/11/06/inmusic-creator-lab-bringing-open-platform-vibe-coding-to-2027-namm-show/", k: "press" },
+  gadgeteer: { t: "The Gadgeteer: inMusic courts modders", u: "https://the-gadgeteer.com/2026/11/09/inmusic-akai-moog-modders-mpc-sample-key/", k: "press" },
   gc: { t: "Guitar Center Riffs: Andy Mac interview", u: "https://www.guitarcenter.com/riffs/interviews/keyboards--midi/akai-professional-mpc-sample-inside-the-pocket-size-mpc-with-andy-mac", k: "press" },
 
   forum: { t: "MPC-Forums › MPC Sample board", u: "https://www.mpc-forums.com/viewforum.php?f=50", k: "community" },
@@ -91,6 +113,49 @@ MPC.SRC = {
   makerworld: { t: "MakerWorld: MPC Sample cover / raiser / stand", u: "https://makerworld.com/en/collections/24309789-case", k: "community" },
   minimidi: { t: "MiniMIDI: TRS MIDI Type A/B reference", u: "https://minimidi.world", k: "community" },
 
+  samplemods: { t: "samplemods.com: community catalog of MPC Sample mods", u: "https://samplemods.com", k: "community" },
+  sampqol: { t: "SampQOL OS (snarebes)", u: "https://github.com/snarebes/SampQOL-OS", k: "community" },
+  melodee: { t: "Melodee groovebox OS (keremimo)", u: "https://github.com/keremimo/melodee-sample", k: "community" },
+  rhythmer: { t: "RHYTHMER OS (jazzyrhythmer)", u: "https://github.com/jazzyrhythmer/mpc-sample-rhythmer-os", k: "community" },
+  mpc600s: { t: "MPC 600 S custom OS (LA-2500)", u: "https://github.com/LA-2500/MPC-600-S", k: "community" },
+  ammod: { t: "Am MOD (AlekseyMalykh)", u: "https://github.com/AlekseyMalykh/am-mod", k: "community" },
+  simplesdk: { t: "MPC Simple plugin SDK (mikefeedback)", u: "https://github.com/mikefeedback/mpc-simple-plugin-sdk", k: "community" },
+  sampleboot: { t: "SampleBoot OS selector (pxcm)", u: "https://github.com/pxcm/SampleBoot", k: "community" },
+  sampleboot6: { t: "SampleBoot issue #6: black screen on 1.4.0.8", u: "https://github.com/pxcm/SampleBoot/issues/6", k: "community" },
+  mpdoom: { t: "mp-doom: DOOM on the MPC Sample (fomoPhil)", u: "https://github.com/fomoPhil/mp-doom", k: "experimental" },
+  doom2: { t: "mpc-sample-doom (jeffwebb-to)", u: "https://github.com/jeffwebb-to/mpc-sample-doom", k: "experimental" },
+  tracker: { t: "MPCTRACKER: MOD/XM/IT tracker (jeffwebb-to)", u: "https://github.com/jeffwebb-to/mpc-sample-tracker", k: "experimental" },
+  furnace: { t: "mpc-furnace: Furnace tracker port (garrettjwilke)", u: "https://github.com/garrettjwilke/mpc-furnace", k: "experimental" },
+  virtualmpc: { t: "virtual-mpc-sample: stock firmware in QEMU (orrpunk-art)", u: "https://github.com/orrpunk-art/virtual-mpc-sample", k: "verified" },
+  rustsdk: { t: "mpc-sample-sdk: Rust mod SDK (ioma8)", u: "https://github.com/ioma8/mpc-sample-sdk", k: "community" },
+  openmpc: { t: "open-mpc/mpc-vst-plugins (MPC Sample porting brief)", u: "https://github.com/open-mpc/mpc-vst-plugins/blob/main/docs/MPC_SAMPLE.md", k: "verified" },
+  matrixMelodee: { t: "MATRIXSYNTH: Melodee for MPC Sample", u: "https://www.matrixsynth.com/2026/11/melodee-for-mpc-sample-16-tracks.html", k: "press" },
+  matrix14: { t: "MATRIXSYNTH: MPC Sample 1.4 update", u: "https://www.matrixsynth.com/2026/11/mpc-sample-14-update-adds-open-source.html", k: "press" },
+  forumQol: { t: "MPC-Forums: SampQOL, a free quality-of-life mod", u: "https://www.mpc-forums.com/viewtopic.php?t=221191", k: "community" },
+  forum600s: { t: "MPC-Forums: Custom Firmware OS (MPC 600 S)", u: "https://www.mpc-forums.com/viewtopic.php?t=221252", k: "community" },
+  vidModCrazy: { t: "MPC Sample Firmware Mod Is Crazy (Low Heat Beats)", u: "https://www.youtube.com/watch?v=015RmevVTR8", k: "video" },
+  vidQol: { t: "MPC Sample QOL Update is Insane!!! (MaxRayMusic)", u: "https://www.youtube.com/watch?v=izSZIJN7dvM", k: "video" },
+  vidMelodee: { t: "Melodee Turns MPC Sample Into a Beast! (Damian Lemar Hudson)", u: "https://www.youtube.com/watch?v=PkKc3mLTl2M", k: "video" },
+  vidBoot: { t: "SampleBoot: running 9 custom OS versions (Ave Mcree)", u: "https://www.youtube.com/watch?v=O_yT_-UTj8E", k: "video" },
+  vidRhythmer: { t: "RHYTHMER OS for MPC Sample (Jazzy Rhythmer)", u: "https://www.youtube.com/watch?v=xKn3jSaN3_M", k: "video" },
+  vid600s: { t: "MPC 600 S Full Video Manual (Doctorb)", u: "https://www.youtube.com/watch?v=MTibHXiCgGk", k: "video" },
+  vidSimple: { t: "Closer look into Akai MPC Simple (Marlow Digs)", u: "https://www.youtube.com/watch?v=Y4LKyTb8q68", k: "video" },
+  vidLaunch: { t: "MPC Sample | Where Beats are Born (Akai Professional)", u: "https://www.youtube.com/watch?v=eC2vNChCAJM", k: "video" },
+  vidLoopop: { t: "loopop: Does it BEAT the Competition? + 5 Power Tips", u: "https://www.youtube.com/watch?v=1wt1Vx3-_0k", k: "video" },
+  vidFirst: { t: "MPC Sample: How to Make your First Beat (Ave Mcree)", u: "https://www.youtube.com/watch?v=b6uyqzjX0Ys", k: "video" },
+  vidShort: { t: "MPC Sample + KO Sidekick mobile setup (soundsbysev, Short)", u: "https://www.youtube.com/shorts/uk3Pm1YAULA", k: "video" },
+  igTeaser: { t: "Akai Pro on Instagram: MPC Sample teaser", u: "https://www.instagram.com/p/DV1HNORjmzw/", k: "official" },
+  elekLooper: { t: "Elektronauts: looper-style recording to sequence length", u: "https://www.elektronauts.com/t/the-all-things-mpc-thread-part-4/240914/8471", k: "community" },
+  notemap8: { t: "jaballer/audio-lab: USB-MIDI note map for all 8 banks", u: "https://github.com/jaballer/audio-lab/pull/47", k: "community" },
+  chordTicks: { t: "MPC-Forums (MPC-Tutor): one 16 Levels event per tick", u: "https://www.mpc-forums.com/viewtopic.php?p=1906644", k: "community" },
+  vidNoteRepeat: { t: "The MPC Sample Note Repeat Trick You're Not Using! (DnC Music)", u: "https://www.youtube.com/watch?v=zhn9zMawQg0", k: "video" },
+  tcPads: { t: "Akai: Time Correct on selected pads", u: "https://support.akaipro.com/en/support/solutions/articles/69000880719", k: "official" },
+  sunwarper: { t: "Sunwarper: 5 things I wish I knew before buying", u: "https://sunwarper.com/post/5-things-i-wish-i-knew-before-buying-the-mpc-sample", k: "community" },
+  sampqolman: { t: "SampQOL manual (notes on stock behaviour)", u: "https://beatops.io/sampqol/manual", k: "community" },
+  compat2: { t: "open-mpc/mpc-compat-tests: 1.4 plugin loading notes", u: "https://github.com/open-mpc/mpc-compat-tests/pull/2", k: "community" },
+  az0xIssue2: { t: "az0x-open-source issue #2: 1.4 LoadPin and 44.1 kHz", u: "https://github.com/inmusic-software/az0x-open-source/issues/2", k: "community" },
+  vidLoopop14: { t: "loopop: v1.4 is here, four free ways to upgrade", u: "https://www.youtube.com/watch?v=sA9RmpaC8bc", k: "video" },
+  futuremusic: { t: "FutureMusic review (87/100)", u: "https://futuremusic.com/2026/09/akai-mpc-sample-review/", k: "press" },
   vidExp: { t: "EXPANSIONS ON THE MPC SAMPLE?! (DJ Ave McRee)", u: "https://www.youtube.com/watch?v=9mCkKUWh8FE", k: "video" },
   vidChop: { t: "Getting Started with MPC Sample: Chop Mode", u: "https://www.youtube.com/watch?v=-_KNPLI-JVc", k: "video" },
   vidWarp: { t: "How To Warp Sample Chops in MPC Sample", u: "https://www.youtube.com/watch?v=53e2zOjvsG0", k: "video" },
@@ -129,6 +194,16 @@ MPC.SHORTCUTS = [
   { keys: "ENCODER (push)", what: "Sample mode: cycle focus through K1–K3 params, then adjust with ENCODER or −/+", ctx: "Global", src: "man13" },
   { keys: "SHIFT + ENCODER (push)", what: "Cycle parameter focus backwards", ctx: "Global", src: "man13" },
   { keys: "POWER + hold:CHOP + MUTE + SAMPLE SELECT", what: "Boot into UPDATE MODE (desktop updater / recovery)", ctx: "Hidden", src: "fw", hot: 1 },
+  // added in firmware 1.4.0 (Nov 2026)
+  { keys: "STOP + ERASE", what: "SCREENSHOT (fw 1.4): first switch Screenshots on in SHIFT + PAD 8 → Dev Enhancements; then saves a date-stamped PNG to the SD card's Screenshots folder (or internal storage)", ctx: "Hidden", src: "man14", hot: 1 },
+  { keys: "SHIFT + B3 (Sample)", what: "FLATTEN PAD (fw 1.4): print the pad's Knob FX into its sample (Tail adds room for delays/reverbs), B3 Do It!, then stack another FX", ctx: "Sample", src: "man14", hot: 1 },
+  { keys: "hold:16 LEVELS + ENCODER", what: "SCALE (fw 1.4): 16-Level Tune in one of 19 scales (Major, Dorian, Blues, Persian, Whole Tone…)", ctx: "Chop", src: "man14", hot: 1 },
+  { keys: "SHIFT + K3 (Sample Select)", what: "PREVIEW VOLUME for the sample browser (fw 1.4)", ctx: "Sample", src: "man14" },
+  { keys: "B2 (Step Edit)", what: "STEP PREVIEW on/off: hear each step as you move (fw 1.4)", ctx: "Step Edit", src: "man14" },
+  { keys: "SHIFT + PAD 8 → Usage Monitor", what: "CPU, RAM, internal disk and SD usage; bars go red when critical (fw 1.4)", ctx: "Menus", src: "man14" },
+  { keys: "SHIFT + PAD 8 → Dev Enhancements (Beta)", what: "Community Knob FX, Developer Mode (SSH over USB), remote screen + audio (fw 1.4, unsupported by Akai)", ctx: "Hidden", src: "devfaq", hot: 1 },
+  { keys: "SAMPLE RECORD → K2 Seq → PLAY", what: "LOOPER (fw 1.4): records exactly one loop from the next downbeat and auto-adds it to the sequence, so it plays straight back. No count-in", ctx: "Record", src: "rn14", hot: 1 },
+  { keys: "SHIFT + KNOB FX → Amp Sim", what: "AMP SIM on anything (Akai tip): K1 cabinet · K2 drive · K3 soft clip. Great on drum buses", ctx: "FX", src: "ampsim", hot: 1 },
 
   // SHIFT + pads
   { keys: "SHIFT + PAD 1", what: "FULL LEVEL: every hit at max velocity", ctx: "Shift Pads", src: "man13" },
@@ -300,18 +375,18 @@ MPC.KNOBFX = [
 /* ---------- page/section index for search ---------- */
 MPC.PAGES = [
   ["index.html", "01 Cheat Sheet", [
-    ["#panel", "Top panel map: every control, SHIFT layer"], ["#rear", "Rear panel I/O"], ["#flow", "Flow-state recipes"],
+    ["#whatsnew", "What's new: monthly update log"], ["#featured", "Featured videos: the MPC Sample in action"], ["#panel", "Top panel map: every control, SHIFT layer"], ["#rear", "Rear panel I/O"], ["#flow", "Flow-state recipes"],
     ["#quick", "Quick hits & panic buttons"], ["#shiftpads", "SHIFT + pad functions"]]],
   ["setup.html", "02 System Config", [
     ["#power", "Power, battery & charging"], ["#firmware", "Firmware updates, update mode, Linux & iOS"], ["#usb", "USB-C: audio, MIDI, network, storage"],
     ["#midi", "MIDI configuration, Type A TRS, notes 36–51"], ["#sync", "Sync Out / CV clock PPQN"], ["#transfer", "Sample & project transfer, SD card"],
     ["#mpc3", "MPC 3.8 round-trip"], ["#input", "Input config & monitoring"], ["#takeover", "Knob takeover modes"], ["#reset", "Factory resets"]]],
   ["deep.html", "03 Secret Manual", [
-    ["#missed", "What the quick-start never told you"], ["#codex", "The shortcut codex (all combos)"], ["#samplemap", "Sample-mode parameter map"],
+    ["#fresh", "Fresh secrets Nov 2026: flatten, scales, looper, screenshots, usage monitor"], ["#missed", "What the quick-start never told you"], ["#codex", "The shortcut codex (all combos)"], ["#samplemap", "Sample-mode parameter map"],
     ["#padfx", "Pad FX encyclopedia"], ["#knobfx", "Knob FX encyclopedia (28)"], ["#flex", "Flex Beat & Color compressor"],
     ["#limits", "Limits and workarounds"], ["#recipes", "Recipes & sound-design tricks"], ["#revisions", "Manual revision diff & conflicts"], ["#timeline", "Firmware timeline"]]],
   ["hacks.html", "04 The Underground", [
-    ["#risk", "Risk ladder"], ["#internals", "Hardware internals: RK3566, AK4558, ST7796S"], ["#firmware-anatomy", "Firmware anatomy & signing"],
+    ["#official-dev", "Official door: Dev Enhancements, SDK, inMusic GitHub, open source"], ["#risk", "Risk ladder"], ["#internals", "Hardware internals: RK3566, AK4558, ST7796S"], ["#firmware-anatomy", "Firmware anatomy & signing"],
     ["#ssh", "Root SSH over USB"], ["#testapp", "Test-app launcher path"], ["#customfw", "RAM-only custom firmware"], ["#patching", "Binary patching & boot menu"],
     ["#protocol", "Control-surface protocol (notes, CC, SysEx)"], ["#sysex", "Pad colour SysEx builder"], ["#webmidi", "Web MIDI pad tester"],
     ["#xpj", "Project files (.xpj) & tools"], ["#plugins", "Hidden plugin-host code"], ["#hwmods", "Hardware mods & accessories"]]],

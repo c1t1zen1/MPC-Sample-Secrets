@@ -250,7 +250,48 @@
     });
   }
 
+  /* ---------- what's new (monthly log) ----------
+     MPC.NEWS is newest-first. Each month: { month: "YYYY-MM", label, summary, items: [{ d, tag, t, b, s: [srcKeys] }] }.
+     The newest month renders open; older months collapse. */
+  function renderNews() {
+    const host = $("#news-host");
+    if (!host || !MPC.NEWS) return;
+    host.innerHTML = MPC.NEWS.map((m, i) => Object.assign({}, m, { items: m.items.slice().sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0)) })).map((m, i) =>
+      '<details class="news-month rv" id="news-' + esc(m.month) + '"' + (i === 0 ? " open" : "") + '><summary><b>' + esc(m.label) + "</b><span>" + esc(m.summary || "") + "</span></summary>" +
+      '<ul class="news-list">' + m.items.map((it) =>
+        '<li><span class="nd">' + esc(it.d) + '</span><span class="nt"><span class="tagn ' + esc(it.tag) + '">' + esc(it.tag) + "</span>" + esc(it.t) + "</span>" +
+        '<span class="nb">' + it.b + " " + (it.s || []).map((k) => '<a class="src" data-s="' + esc(k) + '"></a>').join("") + "</span></li>"
+      ).join("") + "</ul></details>"
+    ).join("");
+  }
+
+  /* ---------- featured videos (click-to-load embeds) ---------- */
+  function renderVideos() {
+    const host = $("#vid-host");
+    if (!host || !MPC.VIDEOS) return;
+    host.innerHTML = MPC.VIDEOS.map((v, i) =>
+      '<article class="vid rv' + (i === 0 ? " hero-vid" : "") + '"><div class="vid-frame"><button type="button" data-yt="' + esc(v.id) + '" aria-label="Play: ' + esc(v.t) + '" style="background-image:url(https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg)"></button></div>' +
+      '<div class="vid-meta"><b>' + esc(v.t) + "</b><small>" + esc(v.ch) + " · " + esc(v.date) + (v.views ? " · " + esc(v.views) : "") + "</small><span>" + esc(v.why) + ' <a href="https://www.youtube.com/watch?v=' + esc(v.id) + '" target="_blank" rel="noopener">Watch on YouTube ↗</a></span></div></article>'
+    ).join("");
+    host.addEventListener("click", (e) => {
+      const b = e.target.closest("button[data-yt]");
+      if (!b) return;
+      const f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(b.dataset.yt) + "?autoplay=1&rel=0";
+      f.title = b.getAttribute("aria-label").replace(/^Play: /, "");
+      f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      f.allowFullscreen = true; f.loading = "lazy";
+      b.replaceWith(f);
+    });
+    const soc = $("#vid-social");
+    if (soc && MPC.SOCIAL && MPC.SOCIAL.length) {
+      soc.innerHTML = MPC.SOCIAL.map((v) => '<li><a class="ln" href="' + esc(v.u) + '" target="_blank" rel="noopener"><span class="ic yt">' + esc(v.ic || "▶") + "</span><b>" + esc(v.t) + "</b><span>" + esc(v.why) + "</span></a></li>").join("");
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    renderNews();
+    renderVideos();
     hydrateSrc();
     renderCodex();
     renderFx();

@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="assets/mpc.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e4002b'/%3E%3Crect x='6' y='6' width='9' height='9' rx='2' fill='%23ffb000'/%3E%3Crect x='17' y='6' width='9' height='9' rx='2' fill='%23111'/%3E%3Crect x='6' y='17' width='9' height='9' rx='2' fill='%23111'/%3E%3Crect x='17' y='17' width='9' height='9' rx='2' fill='%23111'/%3E%3C/svg%3E">
 <script src="assets/data.js" defer></script>
+<script src="assets/news.js" defer></script>
 <script src="assets/mpc.js" defer></script>
 <script src="assets/panel.js" defer></script>
 </head>
@@ -43,6 +44,14 @@
       <span class="chip"><b>8×16</b> PADS · <b>32</b> VOICES · <b>60+</b> FX</span>
       <span class="chip">BATTERY <b>~5 h</b></span>
     </div>
+    <p class="updated-note"><span class="blink" style="width:7px;height:7px;background:var(--green);border-radius:50%;display:inline-block"></span>UPDATED <b data-sync="date"></b> · firmware 1.4, Akai's open-source moves, the mod wave and featured videos · <a href="#whatsnew">what's new ↓</a></p>
+  </section>
+
+  <section id="featured" class="section no-print" style="padding-top:8px" data-search="Featured videos: MPC Sample beat performances">
+    <div class="section-head"><span class="idx">// FEATURED</span><h2 data-decrypt>See it make beats</h2>
+      <p>The most-watched MPC Sample performances, from Akai's own launch film to a techno set with no talking. Tap a video to play it here. View counts are rounded, read in November 2026.</p></div>
+    <div class="vid-grid" id="vid-host"></div>
+    <ul class="links grid g2 vid-social rv" id="vid-social" aria-label="More short-form clips"></ul>
   </section>
 
   <section id="panel" class="section" style="padding-top:12px" data-search="Top panel diagram">
@@ -169,6 +178,12 @@
         <p class="small faint">More recipes, every FX parameter and the full combo codex are on <a href="deep.html">03 Secret Manual</a>.</p>
       </div>
     </div>
+  </section>
+
+  <section id="whatsnew" class="section" data-search="What's new: monthly update log">
+    <div class="section-head"><span class="idx">// WHAT'S NEW</span><h2 data-decrypt>The monthly update</h2>
+      <p>Every month this guide gets re-checked against Akai's docs, the forums and GitHub. The newest month is open; older ones fold away. Last sync <b data-sync="date"></b>. Next planned sync: <b data-sync="next"></b>.</p></div>
+    <div id="news-host"></div>
   </section>
 
   <section class="section no-print" id="replica">

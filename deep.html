@@ -39,6 +39,7 @@
   <div class="with-toc">
     <aside class="toc" aria-label="On this page">
       <b>// ON THIS PAGE</b>
+      <a href="#fresh">Fresh secrets (Nov 26)</a>
       <a href="#missed">Never told you</a>
       <a href="#codex">Shortcut codex</a>
       <a href="#samplemap">Sample-mode map</a>
@@ -52,7 +53,26 @@
     </aside>
     <div>
 
-      <section id="missed" class="section" style="padding-top:20px">
+      <section id="fresh" class="section" style="padding-top:20px">
+        <div class="section-head"><span class="idx">3.0</span><h2 data-decrypt>Fresh secrets: November 2026</h2><p>New in firmware 1.4 and newly dug up by owners. Everything new is also in the codex below. <a href="index.html#whatsnew">All monthly updates</a>.</p></div>
+        <div class="grid g3">
+          <div class="card red rv"><h4>Flatten, then stack</h4><p class="small">Sample mode <span data-keys="SHIFT + B3"></span>: renders the pad through its Knob FX into the sample. Set <b>Tail</b> for reverb or delay, <kbd class="k">B3</kbd> Do It. Now load a <i>second</i> Knob FX on the same pad. The old FX settings are baked in for good. <span class="badge b-official">official</span> <a class="src" data-s="man14"></a><a class="src" data-s="rn14"></a></p></div>
+          <div class="card rv"><h4>Play in key: 19 scales</h4><p class="small">Hold <kbd class="k">16 LEVELS</kbd> and turn the <kbd class="k">ENCODER</kbd>, then let go: Tune is picked for you. Chromatic, Major, minors, pentatonics, all seven modes, Blues, Flamenco, Gypsy, Hungarian Gypsy, Persian, Major Bebop, Whole Tone. One report says scales don't apply while Warp is set to Pitch. <span class="badge b-official">official</span> <a class="src" data-s="man14"></a><a class="src" data-s="sampqolman"></a></p></div>
+          <div class="card rv"><h4>The looper hiding in Sample Record</h4><p class="small"><kbd class="k">SAMPLE RECORD</kbd> → <kbd class="k">K2</kbd> <b>Seq</b> → <kbd class="k">PLAY</kbd>. It waits for the top of the loop, records exactly one cycle, and since 1.4 drops the take into the sequence so it plays right back. Layer a bassline over a drum loop without stopping. <span class="badge b-official">official</span> <a class="src" data-s="rn14"></a><a class="src" data-s="elekLooper"></a></p></div>
+          <div class="card rv"><h4>Screenshot anything</h4><p class="small">Switch <b>Screenshots</b> on in <span data-keys="SHIFT + PAD 8"></span> → Dev Enhancements (Beta). Then <span data-keys="STOP + ERASE"></span> saves a date-stamped PNG to <code>Screenshots</code> on the card. Perfect for posting your settings. <span class="badge b-official">official</span> <a class="src" data-s="man14"></a></p></div>
+          <div class="card rv"><h4>Quiet auditioning</h4><p class="small">In <kbd class="k">SAMPLE SELECT</kbd>, <span data-keys="SHIFT + K3"></span> sets preview volume. In Step Edit (<span data-keys="SHIFT + SEQ"></span>), <kbd class="k">B2</kbd> turns on step preview: every event plays as you land on it. <span class="badge b-official">official</span> <a class="src" data-s="man14"></a></p></div>
+          <div class="card rv"><h4>Usage Monitor</h4><p class="small"><span data-keys="SHIFT + PAD 8"></span> → <b>Usage Monitor</b>, between Takeover and Reset: CPU, RAM, internal disk and SD as live bars. Over 80% RAM you get a warning pop-up. <span class="badge b-official">official</span> <a class="src" data-s="man14"></a><a class="src" data-s="rn14"></a></p></div>
+          <div class="card rv"><h4>Print your rolls</h4><p class="small">Set the record source to <b>Resample</b>, record while holding <kbd class="k">NOTE REPEAT</kbd> on the hats, then trim and save it to a pad. Frees voices and turns repeats into instant arps. <span class="badge b-community">community</span> <a class="src" data-s="vidNoteRepeat"></a></p></div>
+          <div class="card rv"><h4>Amp Sim as a pad EQ</h4><p class="small"><span data-keys="SHIFT + KNOB FX"></span> → Amp Sim, cabinet <b>D.I.</b>, Drive <b>0</b>, then the SHIFT layer gives you Bass / Mid / Treble. Light only the pads you want EQ'd. A 3-band EQ that isn't in the FX list by name. <span class="badge b-official">official</span> <a class="src" data-s="ampsim"></a></p></div>
+          <div class="card rv"><h4>Time Correct on some pads only</h4><p class="small"><span data-keys="SHIFT + PAD 14"></span>, then hit the pads to <b>leave out</b>: their marker goes from grey to black. Quantize the hats, keep the human kick. <span class="badge b-official">official</span> <a class="src" data-s="tcPads"></a></p></div>
+          <div class="card rv"><h4>Chords need a tick of space</h4><p class="small">Each sequence step holds only one 16 Levels event. Played live, chords are fine; in Step Edit, nudge each note at least 1 tick apart. Time Correct can also collapse a chord to one tone. <span class="badge b-community">community</span> <a class="src" data-s="chordTicks"></a><a class="src" data-s="sampqolman"></a></p></div>
+          <div class="card rv"><h4>All 8 banks over USB-MIDI</h4><p class="small">Pad note = <code>(36 + 16 × bank + pad) mod 128</code>, banks A–H = 0–7, pads from 0. Bank B starts at 52; above 127 it wraps, so bank H sits on notes 20–35. Set Pad MIDI Out to <b>Always</b> or nothing is sent. <span class="badge b-community">community</span> <a class="src" data-s="notemap8"></a></p></div>
+          <div class="card rv"><h4>Two USB gotchas</h4><p class="small">USB audio out ignores <kbd class="k">MAIN VOLUME</kbd>, so set level in your DAW (one report). And the Sample is a USB <i>device</i>, not a host: a USB-C MIDI keyboard plugged straight in won't work. Use TRS MIDI In or a host box. <span class="badge b-community">community</span> <a class="src" data-s="sunwarper"></a><a class="src" data-s="sampqolman"></a></p></div>
+          <div class="card rv"><h4>Monitoring isn't what you record</h4><p class="small">Input monitoring reportedly runs through the active Knob FX even with Rec Input Effects off. If the take sounds drier than the monitor, that's why. Snap-to-zero only works in Trim, zoomed out. <span class="badge b-experimental">unconfirmed</span> <a class="src" data-s="sampqolman"></a></p></div>
+        </div>
+      </section>
+
+      <section id="missed" class="section">
         <div class="section-head"><span class="idx">3.1</span><h2 data-decrypt>What the quick-start never told you</h2><p>Each of these is in the official PDF or release notes, or verified by the community, but buried. Badges show the evidence level.</p></div>
         <div class="grid g3">
           <div class="card rv"><h4>Zoom exists</h4><p class="small"><span data-keys="SHIFT + K1"></span><span data-keys="SHIFT + K2"></span><span data-keys="SHIFT + K3"></span> zoom the waveform at Start / End / Loop, in Trim and in Chop. Reviewers missed it because it isn't printed anywhere on the panel. <span class="badge b-official">manual</span> <a class="src" data-s="man13"></a><a class="src" data-s="gearnews"></a></p></div>
@@ -127,7 +147,7 @@
               <tr><td class="n">K3</td><td>Dry/Wet 0–100%</td></tr>
               <tr><td class="n">B3</td><td>Quantize: start on the next division</td></tr>
             </tbody></table>
-            <p class="small" style="margin-top:8px"><span class="badge b-official">known issue</span> glitches while tempo changes, so go 100% dry first. <a class="src" data-s="rn13"></a></p>
+            <p class="small" style="margin-top:8px"><span class="badge b-official">known issue</span> glitches while tempo changes on 1.3, so go 100% dry first; 1.4.0 fixes the external-sync glitches. <a class="src" data-s="rn13"></a><a class="src" data-s="rn14"></a></p>
           </div>
           <div class="card rv">
             <h3>Color compressor</h3>
@@ -190,6 +210,7 @@
             <tr><td class="n">v1.0 RevB</td><td>MPC3 line walked back: "Project import and export is not currently supported… upcoming firmware… MPC 3.8 and higher".</td><td><a class="src" data-s="manB">PDF</a></td></tr>
             <tr><td class="n">v1.0 RevC</td><td>MIDI jacks now specified as <b>TRS Type A</b>. Windows 10 users told to use the desktop updater, not the web page.</td><td><a class="src" data-s="manC">PDF</a></td></tr>
             <tr><td class="n">v1.3.0 RevA</td><td>Adds Normalize (SHIFT + B2 in Trim) and the Takeover settings (Pickup / Scaled / Instant).</td><td><a class="src" data-s="man13">PDF</a></td></tr>
+            <tr><td class="n">v1.4.0 RevA</td><td>New "Updates in v1.4" chapter: Flatten (SHIFT + B3), 19 scales (hold 16 LEVELS + ENCODER), preview volume (SHIFT + K3 in Sample Select), Step preview (B2), Usage Monitor, Screenshot (STOP + ERASE), Dev Enhancements. The HTML online guide hadn't caught up as of 29 Nov.</td><td><a class="src" data-s="man14">PDF</a></td></tr>
           </tbody></table></div>
         <div class="grid g2">
           <div class="card rv"><h4><span class="badge b-conflict">conflict</span> Recall length</h4><p class="small">Manual body: last <b>25 s</b> of input. Spec table: "30 seconds of audio or pad performance". Andy Mac also says 25 s. <a class="src" data-s="man13"></a><a class="src" data-s="gc"></a></p></div>
@@ -212,7 +233,12 @@
             <tr><td class="n">2026-09-20</td><td>briwil78 opens "MPC Sample (AC50) early firmware/hardware findings" on MPC-Forums.</td><td><a class="src" data-s="forum"></a></td></tr>
             <tr><td class="n">2026-10-19</td><td>puckcv logs in as root over USB via SD autorun, without flashing anything.</td><td><a class="src" data-s="ssh"></a></td></tr>
             <tr><td class="n">2026-10-22</td><td>mpc-sample-lab: read-only eMMC backup, panel protocol verified, first custom Sample-Mode firmware running from RAM.</td><td><a class="src" data-s="lab"></a></td></tr>
-            <tr><td class="n">2026-10-26</td><td>Boot-menu and UI-toolkit projects appear for running multiple custom apps. You are here.</td><td><a class="src" data-s="boot"></a><a class="src" data-s="uikit"></a></td></tr>
+            <tr><td class="n">2026-10-26</td><td>Boot-menu and UI-toolkit projects appear for running multiple custom apps.</td><td><a class="src" data-s="boot"></a><a class="src" data-s="uikit"></a></td></tr>
+            <tr><td class="n">2026-10-28</td><td>Akai teases <b>SampleKey</b>, a keyboard sibling, and says it is "opening the firmware" to the vibe-coding community, the MPC Sample included.</td><td><a class="src" data-s="synthkey"></a><a class="src" data-s="mrkey"></a></td></tr>
+            <tr><td class="n">2026-11-04</td><td>inMusic opens a GitHub org and posts the GPL/LGPL Linux components for MPC Sample 1.3.0 (az0x-open-source).</td><td><a class="src" data-s="az0x"></a></td></tr>
+            <tr><td class="n">2026-11-05</td><td>inMusic announces a <b>Creator Lab</b> for modders at NAMM 2027 (Jan 28–30).</td><td><a class="src" data-s="namm27"></a><a class="src" data-s="cdmnamm"></a></td></tr>
+            <tr><td class="n">2026-11-12</td><td>MPC 3.10.1 ships Developer mode and the MIT-licensed <b>MPC Plugin Builder SDK</b>, built for AI coding agents.</td><td><a class="src" data-s="mpc3101"></a><a class="src" data-s="sdk"></a></td></tr>
+            <tr><td class="n">2026-11-24</td><td><b>Firmware 1.4.0</b>: community Knob FX (beta), Developer Mode SSH, Flatten Pad, 19 scales, Usage Monitor, screenshots. You are here.</td><td><a class="src" data-s="rn14"></a><a class="src" data-s="fader14"></a></td></tr>
           </tbody></table></div>
       </section>
 

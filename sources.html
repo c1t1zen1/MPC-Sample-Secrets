@@ -55,10 +55,13 @@
     <div>
 
       <section id="official" class="section" style="padding-top:20px">
-        <div class="section-head"><span class="idx">5.1</span><h2 data-decrypt>Official channels</h2><p>Grab the newest manual: v1.3.0 RevA documents Normalize and Takeover; the launch PDF doesn't.</p></div>
+        <div class="section-head"><span class="idx">5.1</span><h2 data-decrypt>Official channels</h2><p>Grab the newest manual: v1.4.0 RevA adds Flatten, scales, the Usage Monitor and Dev Enhancements. Akai now has its own GitHub org, too.</p></div>
         <div class="grid g2">
           <ul class="links rv">
-            <li><a class="ln" data-href="man13"><span class="ic of">PDF</span><b>User Guide v1.3.0 (RevA)</b><span>Current. 67 pages. Every shortcut on this site traces here.</span></a></li>
+            <li><a class="ln" data-href="man14"><span class="ic of">PDF</span><b>User Guide v1.4.0 (RevA)</b><span>Current. Adds an "Updates in v1.4" chapter.</span></a></li>
+            <li><a class="ln" data-href="rn14"><span class="ic of">RN</span><b>Firmware 1.4.0 release notes</b><span>Community Knob FX, Dev Mode, Flatten, scales, fixes, known issues.</span></a></li>
+            <li><a class="ln" data-href="devfaq"><span class="ic of">FAQ</span><b>1.4 Dev Enhancements (Beta) FAQ</b><span>Enabling, VST2 Plugins folder, SSH, remote screen, support policy.</span></a></li>
+            <li><a class="ln" data-href="man13"><span class="ic of">PDF</span><b>User Guide v1.3.0 (RevA)</b><span>67 pages. Most shortcuts on this site trace here.</span></a></li>
             <li><a class="ln" data-href="web"><span class="ic of">WEB</span><b>Online User Guide</b><span>The same manual as clickable HTML.</span></a></li>
             <li><a class="ln" data-href="rn13"><span class="ic of">RN</span><b>Firmware 1.3.0 release notes</b><span>Normalize, Takeover, fixes, known issues.</span></a></li>
             <li><a class="ln" data-href="rn12"><span class="ic of">RN</span><b>Firmware 1.2.0 release notes</b><span>SD Card Access, Song → Sequence, Loop Lock.</span></a></li>
@@ -67,7 +70,9 @@
           <ul class="links rv">
             <li><a class="ln" data-href="faq"><span class="ic of">FAQ</span><b>Akai FAQ: MPC Sample</b><span>Capacity, MPC 3.8 compatibility, TRS Type A, FX overview.</span></a></li>
             <li><a class="ln" data-href="fw"><span class="ic of">FW</span><b>Firmware update article</b><span>Browser flow, iOS adapters, Windows 10 update mode.</span></a></li>
-            <li><a class="ln" data-href="dl"><span class="ic of">DL</span><b>Downloads: MPC Sample</b><span>Updater, drivers, manuals.</span></a></li>
+            <li><a class="ln" data-href="dl"><span class="ic of">DL</span><b>Downloads: MPC Sample</b><span>Updater, drivers, manuals, SDK.</span></a></li>
+            <li><a class="ln" data-href="inmusicgh"><span class="ic gh">GH</span><b>inMusic on GitHub</b><span>Official since Nov 2026: Plugin Builder SDK (MIT), GPL source archive, remote-screen tool.</span></a><div class="alt"><a class="src" data-s="sdk">SDK</a><a class="src" data-s="az0x">GPL SRC</a><a class="src" data-s="remotescreen">SCREEN</a></div></li>
+            <li><a class="ln" data-href="stems"><span class="ic of">KB</span><b>Export stems through MPC 3</b><span>Open the .xpj in MPC 3, Audio Mixdown, Separate Tracks.</span></a></li>
             <li><a class="ln" data-href="yt"><span class="ic yt">YT</span><b>Akai Pro on YouTube</b><span>Official tutorials, including Andy Mac's workflow series.</span></a></li>
             <li><a class="ln" data-href="store"><span class="ic of">$</span><b>The MPC Store</b><span>Official expansions and plugins (for the big MPCs).</span></a></li>
           </ul>
@@ -95,14 +100,36 @@
       </section>
 
       <section id="repos" class="section">
-        <div class="section-head"><span class="idx">5.3</span><h2 data-decrypt>GitHub repos</h2><p>Found by searching GitHub for the hardware. Grouped by what they let you do. None of them ship Akai firmware.</p></div>
+        <div class="section-head"><span class="idx">5.3</span><h2 data-decrypt>GitHub repos</h2><p>Found by searching GitHub for the hardware. Grouped by what they let you do. None of them ship Akai firmware. Star counts and dates were checked on 29 Nov 2026.</p></div>
+        <h3>Official: inMusic on GitHub <span class="badge b-official">new Nov 2026</span></h3>
+        <ul class="links grid g2 rv" style="margin-bottom:18px">
+          <li><a class="ln" data-href="sdk"><span class="ic gh">GH</span><b>inmusic-software/mpc-plugin-builder-sdk</b><span>Build MPC plugins with an AI coding agent. MIT. Knob FX on the MPC Sample from fw 1.4.</span></a></li>
+          <li><a class="ln" data-href="az0x"><span class="ic gh">GH</span><b>inmusic-software/az0x-open-source</b><span>GPL/LGPL Linux components for MPC Sample 1.3.0 and the G1/G2 MPCs.</span></a></li>
+          <li><a class="ln" data-href="remotescreen"><span class="ic gh">GH</span><b>inmusic-software/mpc-remote-screen</b><span>Desktop viewer for the 1.4 Remote Screen developer tool.</span></a></li>
+          <li><a class="ln" data-href="edisksd"><span class="ic gh">GH</span><b>inmusic-software/edisksd</b><span>LGPL-2.1 disk daemon for embedded Linux.</span></a></li>
+        </ul>
+        <h3>The November mod wave <span class="badge b-community">new</span></h3>
+        <ul class="links grid g2 rv" style="margin-bottom:18px">
+          <li><a class="ln" data-href="samplemods"><span class="ic to">WEB</span><b>samplemods.com</b><span>The community catalog: 111 mods, apps, plugins, games and tools (29 Nov).</span></a></li>
+          <li><a class="ln" data-href="sampqol"><span class="ic gh">GH</span><b>snarebes/SampQOL-OS</b><span>Most-starred mod: 16 drum tracks, mixer, 128-slice chop, stems. 1.3.0.12 only.</span></a></li>
+          <li><a class="ln" data-href="melodee"><span class="ic gh">GH</span><b>keremimo/melodee-sample</b><span>16-track groovebox OS with a VST3/LV2/CLAP host. AGPL, 1.3 and 1.4.</span></a></li>
+          <li><a class="ln" data-href="rhythmer"><span class="ic gh">GH</span><b>jazzyrhythmer/mpc-sample-rhythmer-os</b><span>Melodee-based OS: 24 engines, 69 kits.</span></a></li>
+          <li><a class="ln" data-href="mpc600s"><span class="ic gh">GH</span><b>LA-2500/MPC-600-S</b><span>MPC3000-style OS at 96 PPQN. MIT.</span></a></li>
+          <li><a class="ln" data-href="ammod"><span class="ic gh">GH</span><b>AlekseyMalykh/am-mod</b><span>Arrange, synth and piano roll on top of stock. 1.3 only.</span></a></li>
+          <li><a class="ln" data-href="sampleboot"><span class="ic gh">GH</span><b>pxcm/SampleBoot</b><span>Boot selector for many custom OSes on one card.</span></a></li>
+          <li><a class="ln" data-href="virtualmpc"><span class="ic gh">GH</span><b>orrpunk-art/virtual-mpc-sample</b><span>Stock firmware in QEMU with a browser panel. The scene's test bed.</span></a></li>
+          <li><a class="ln" data-href="rustsdk"><span class="ic gh">GH</span><b>ioma8/mpc-sample-sdk</b><span>Rust SDK for mods on 1.3.0.12 and 1.4.0.8.</span></a></li>
+          <li><a class="ln" data-href="tracker"><span class="ic gh">GH</span><b>jeffwebb-to/mpc-sample-tracker</b><span>MOD/XM/IT tracker on the pads.</span></a></li>
+          <li><a class="ln" data-href="mpdoom"><span class="ic gh">GH</span><b>fomoPhil/mp-doom</b><span>DOOM. On an MPC. GPL-2.0.</span></a></li>
+          <li><a class="ln" data-href="openmpc"><span class="ic gh">GH</span><b>open-mpc/mpc-vst-plugins</b><span>Open MPC plugins, with an MPC Sample porting brief.</span></a></li>
+        </ul>
         <h3>Reverse engineering &amp; firmware</h3>
         <ul class="links grid g2 rv" style="margin-bottom:18px">
           <li><a class="ln" data-href="lab"><span class="ic gh">GH</span><b>gospodindilly-ops/mpc-sample-lab</b><span>The big one: platform map, eMMC backup, panel protocol, audio/display notes, custom Sample-Mode firmware. Russian + English docs.</span></a></li>
           <li><a class="ln" data-href="ssh"><span class="ic gh">GH</span><b>orrpunk-art/mpc-sample-root-ssh</b><span>puckcv's temporary USB root SSH via SD autorun. v1.2.0, macOS/Linux-tested.</span></a></li>
           <li><a class="ln" data-href="re"><span class="ic gh">GH</span><b>jrold/MPC-Sample-RE</b><span>Updater unpacking, AZ0x image parser, signing analysis, test-app path, plugin-host strings.</span></a></li>
           <li><a class="ln" data-href="patcher"><span class="ic gh">GH</span><b>garrettjwilke/mpc-sample-patcher</b><span>Reversible byte-patch scaffold, RAM-only, hash-gated.</span></a><div class="alt"><a class="src" data-s="patcher2">FORK</a></div></li>
-          <li><a class="ln" data-href="boot"><span class="ic gh">GH</span><b>garrettjwilke/mpc-boot-thingy</b><span>Boot menu to switch between custom firmware and apps.</span></a></li>
+          <li><a class="ln" data-href="boot"><span class="ic gh">GH</span><b>garrettjwilke/mpc-boot-thingy</b><span>Boot menu to switch between custom firmware and apps. samplemods now lists it as removed; SampleBoot fills the gap.</span></a></li>
           <li><a class="ln" data-href="uikit"><span class="ic gh">GH</span><b>garrettjwilke/mpc-ui-toolkit</b><span>C UI library for the 320×240 screen, with a Sudoku demo.</span></a></li>
         </ul>
         <h3>Production tools</h3>
@@ -134,6 +161,11 @@
       <section id="press" class="section">
         <div class="section-head"><span class="idx">5.4</span><h2 data-decrypt>Press &amp; reviews</h2></div>
         <ul class="links grid g2 rv">
+          <li><a class="ln" data-href="fader14"><span class="ic pr">NEW</span><b>The FADER: firmware 1.4</b><span>Community-built effects, with Andy Mac on why.</span></a><div class="alt"><a class="src" data-s="sonic14">SONICSTATE</a><a class="src" data-s="matrix14">MATRIXSYNTH</a></div></li>
+          <li><a class="ln" data-href="mrsdk"><span class="ic pr">MR</span><b>MusicRadar: vibe-code plugins with Akai's SDK</b><span>The Plugin Builder SDK explained.</span></a><div class="alt"><a class="src" data-s="synthtopia3101">SYNTHTOPIA</a><a class="src" data-s="sonic3101">SONICSTATE</a></div></li>
+          <li><a class="ln" data-href="cdmnamm"><span class="ic pr">CDM</span><b>CDM: inMusic opens up for NAMM</b><span>Creator Lab, open versions of MPC Sample and SampleKey.</span></a><div class="alt"><a class="src" data-s="synthtopiaLab">SYNTHTOPIA</a><a class="src" data-s="gadgeteer">GADGETEER</a></div></li>
+          <li><a class="ln" data-href="synthkey"><span class="ic pr">SA</span><b>SampleKey teaser and "open firmware"</b><span>Akai's keyboard sibling, 28 Oct 2026.</span></a><div class="alt"><a class="src" data-s="mrkey">MUSICRADAR</a></div></li>
+          <li><a class="ln" data-href="futuremusic"><span class="ic pr">87</span><b>FutureMusic review</b><span>87/100, Recommended (Sep 2026).</span></a></li>
           <li><a class="ln" data-href="gearnews"><span class="ic pr">4.5</span><b>Gearnews review</b><span>Hands-on details, Knob FX single-slot limit, zoom only in the PDF.</span></a></li>
           <li><a class="ln" data-href="musictech"><span class="ic pr">8/10</span><b>MusicTech review</b><span>Versus SP-404MKII and EP-133; Pumper house trick.</span></a></li>
           <li><a class="ln" data-href="musicradar"><span class="ic pr">MR</span><b>MusicRadar review</b><span>"Closest thing to a vintage MPC in decades."</span></a></li>
@@ -152,7 +184,14 @@
           <li><a class="ln" data-href="vidWarp"><span class="ic yt">▶</span><b>How to warp sample chops</b><span>Warp modes in practice.</span></a></li>
           <li><a class="ln" data-href="vidBeat"><span class="ic yt">▶</span><b>Turn your chops into a beat</b><span>Full flow, sample to sequence.</span></a></li>
           <li><a class="ln" data-href="vidExp"><span class="ic yt">▶</span><b>Expansions on the MPC Sample?! (DJ Ave McRee)</b><span>Claims a route for MPC Expansion content via MPC 3. Credits Grayson.</span></a></li>
-          <li><a class="ln" data-href="bootvid"><span class="ic yt">▶</span><b>mpc boot thingy demo</b><span>Custom apps and firmware picked from a boot menu.</span></a></li>
+          <li><a class="ln" data-href="bootvid"><span class="ic yt">▶</span><b>mpc boot thingy demo</b><span>Custom apps and firmware picked from a boot menu. May have been taken down.</span></a></li>
+          <li><a class="ln" data-href="vidLoopop14"><span class="ic yt">▶</span><b>loopop: v1.4 is here</b><span>Four free ways to upgrade with the new firmware.</span></a></li>
+          <li><a class="ln" data-href="vidLoopop"><span class="ic yt">▶</span><b>loopop: review + 5 power tips</b><span>The deep-dive review everyone links to.</span></a></li>
+          <li><a class="ln" data-href="vidFirst"><span class="ic yt">▶</span><b>How to make your first beat (Ave Mcree)</b><span>About 140K views. The friendliest start.</span></a></li>
+          <li><a class="ln" data-href="vidModCrazy"><span class="ic yt">▶</span><b>MPC Sample firmware mod is crazy (Low Heat Beats)</b><span>The mod wave, on camera.</span></a></li>
+          <li><a class="ln" data-href="vidMelodee"><span class="ic yt">▶</span><b>Melodee turns MPC Sample into a beast</b><span>16 tracks and plugins on the tiny box.</span></a></li>
+          <li><a class="ln" data-href="vidBoot"><span class="ic yt">▶</span><b>SampleBoot: 9 custom OSes (Ave Mcree)</b><span>One card, many operating systems.</span></a></li>
+          <li><a class="ln" href="index.html#featured"><span class="ic yt">★</span><b>Featured performances</b><span>The best beat videos, playable right on page 01.</span></a></li>
           <li><a class="ln" data-href="padhead"><span class="ic to">TXT</span><b>Padhead guides</b><span>Chopping, loading kits, playing in key.</span></a><div class="alt"><a class="src" data-s="padheadKit">LOAD KIT</a><a class="src" data-s="padheadKey">IN KEY</a></div></li>
         </ul>
       </section>
