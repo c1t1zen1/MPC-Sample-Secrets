@@ -1,0 +1,13 @@
+# Narrator tools (MLX-Audio TTS + Whisper word timing). Apple Silicon, Python 3.12.
+#   uv venv --python 3.12 vo/.venv && uv pip install --python vo/.venv/bin/python -r vo/requirements.txt
+#   brew install espeak-ng        # only for the Kokoro voices
+mlx==0.32.5
+mlx-audio==0.6.8
+mlx-whisper==0.4.3
+misaki[en]==0.9.4
+espeakng-loader==0.2.4
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0
+pyloudnorm==0.2.0
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

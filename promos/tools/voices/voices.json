@@ -1,0 +1,41 @@
+{
+  "ref_text": "Welcome back to the lab. Today we're digging into the tiny box with big secrets, and trust me, you're going to love this.",
+  "voices": {
+    "nova": {
+      "file": "nova.wav",
+      "gender": "female",
+      "design": "An energetic American female narrator for a hip-hop beatmaking video. Bright, punchy, confident and cool, clear studio-quality voice, medium-low pitch.",
+      "note": "Alt female narrator for the Nov 2026 promo; all 9 lines read correctly; L03 ran 0.13 s over its slot"
+    },
+    "nova-2": {
+      "file": "nova-2.wav",
+      "gender": "female",
+      "design": "An energetic American female narrator for a hip-hop beatmaking video. Bright, punchy, confident and cool, clear studio-quality voice, medium-low pitch.",
+      "note": "Second take of the same design, not tested on full lines"
+    },
+    "host-f": {
+      "file": "host-f.wav",
+      "gender": "female",
+      "design": "A young American woman in her late twenties. Warm, confident, energetic music-tech host with a smile in her voice. Crisp, clear diction, medium pitch, upbeat pace.",
+      "note": "Not tested on full lines"
+    },
+    "host-f-2": {
+      "file": "host-f-2.wav",
+      "gender": "female",
+      "design": "A young American woman in her late twenties. Warm, confident, energetic music-tech host with a smile in her voice. Crisp, clear diction, medium pitch, upbeat pace.",
+      "note": "Not tested on full lines"
+    },
+    "narrator-m": {
+      "file": "narrator-m.wav",
+      "gender": "male",
+      "design": "An energetic American male narrator in his thirties for a hip-hop beatmaking video. Warm, confident, cool, crisp diction, medium-low pitch, hype but smooth.",
+      "note": "Not tested on full lines"
+    },
+    "narrator-m-2": {
+      "file": "narrator-m-2.wav",
+      "gender": "male",
+      "design": "An energetic American male narrator in his thirties for a hip-hop beatmaking video. Warm, confident, cool, crisp diction, medium-low pitch, hype but smooth.",
+      "note": "Not tested on full lines"
+    }
+  }
+}
