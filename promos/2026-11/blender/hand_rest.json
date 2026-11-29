@@ -1,0 +1,314 @@
+{
+ "units": "metres",
+ "ctrl_axes": {
+  "+Y": "wrist -> fingertips",
+  "+Z": "out of the back of the hand (dorsal)",
+  "+X": "Y x Z: right hand -> pinky side, left hand -> thumb side"
+ },
+ "origin": "wrist joint centre (Ctrl location)",
+ "hands": {
+  "R": {
+   "fingers": {
+    "thumb": {
+     "hover_tip": [
+      -0.054321,
+      0.113555,
+      -0.037679
+     ],
+     "rest_tip_straightish": [
+      -0.055206,
+      0.11619,
+      -0.038237
+     ],
+     "root_joint": [
+      -0.02,
+      0.022,
+      -0.01
+     ],
+     "segment_lengths": [
+      0.046,
+      0.033,
+      0.028
+     ],
+     "reach_max": 0.107,
+     "reach_comfort": [
+      0.06634,
+      0.10165
+     ],
+     "tip_radius": 0.0075,
+     "wrist_to_tip_rest": 0.1342
+    },
+    "index": {
+     "hover_tip": [
+      -0.032245,
+      0.145435,
+      -0.061617
+     ],
+     "rest_tip_straightish": [
+      -0.035976,
+      0.175821,
+      -0.020492
+     ],
+     "root_joint": [
+      -0.0255,
+      0.0905,
+      -0.002
+     ],
+     "segment_lengths": [
+      0.042,
+      0.025,
+      0.0215
+     ],
+     "reach_max": 0.0885,
+     "reach_comfort": [
+      0.05487,
+      0.08407
+     ],
+     "tip_radius": 0.0057,
+     "wrist_to_tip_rest": 0.18063
+    },
+    "middle": {
+     "hover_tip": [
+      -0.007552,
+      0.155275,
+      -0.064256
+     ],
+     "rest_tip_straightish": [
+      -0.008144,
+      0.189193,
+      -0.020333
+     ],
+     "root_joint": [
+      -0.0065,
+      0.095,
+      0.0
+     ],
+     "segment_lengths": [
+      0.0455,
+      0.028,
+      0.0235
+     ],
+     "reach_max": 0.097,
+     "reach_comfort": [
+      0.06014,
+      0.09215
+     ],
+     "tip_radius": 0.0059,
+     "wrist_to_tip_rest": 0.19046
+    },
+    "ring": {
+     "hover_tip": [
+      0.016629,
+      0.143408,
+      -0.065992
+     ],
+     "rest_tip_straightish": [
+      0.019829,
+      0.179982,
+      -0.021455
+     ],
+     "root_joint": [
+      0.012,
+      0.0905,
+      -0.002
+     ],
+     "segment_lengths": [
+      0.043,
+      0.027,
+      0.0225
+     ],
+     "reach_max": 0.0925,
+     "reach_comfort": [
+      0.05735,
+      0.08787
+     ],
+     "tip_radius": 0.0056,
+     "wrist_to_tip_rest": 0.18234
+    },
+    "pinky": {
+     "hover_tip": [
+      0.037158,
+      0.11988,
+      -0.059129
+     ],
+     "rest_tip_straightish": [
+      0.043925,
+      0.151716,
+      -0.021818
+     ],
+     "root_joint": [
+      0.029,
+      0.0815,
+      -0.006
+     ],
+     "segment_lengths": [
+      0.034,
+      0.0205,
+      0.0195
+     ],
+     "reach_max": 0.074,
+     "reach_comfort": [
+      0.04588,
+      0.0703
+     ],
+     "tip_radius": 0.005,
+     "wrist_to_tip_rest": 0.15945
+    }
+   },
+   "hover_lowest_fingertip_z": -0.06599,
+   "note": "hover_tip = fingertip position in Ctrl space for the relaxed hover pose"
+  },
+  "L": {
+   "fingers": {
+    "thumb": {
+     "hover_tip": [
+      0.054321,
+      0.113555,
+      -0.037679
+     ],
+     "rest_tip_straightish": [
+      0.055206,
+      0.11619,
+      -0.038237
+     ],
+     "root_joint": [
+      0.02,
+      0.022,
+      -0.01
+     ],
+     "segment_lengths": [
+      0.046,
+      0.033,
+      0.028
+     ],
+     "reach_max": 0.107,
+     "reach_comfort": [
+      0.06634,
+      0.10165
+     ],
+     "tip_radius": 0.0075,
+     "wrist_to_tip_rest": 0.1342
+    },
+    "index": {
+     "hover_tip": [
+      0.032245,
+      0.145435,
+      -0.061617
+     ],
+     "rest_tip_straightish": [
+      0.035976,
+      0.175821,
+      -0.020492
+     ],
+     "root_joint": [
+      0.0255,
+      0.0905,
+      -0.002
+     ],
+     "segment_lengths": [
+      0.042,
+      0.025,
+      0.0215
+     ],
+     "reach_max": 0.0885,
+     "reach_comfort": [
+      0.05487,
+      0.08407
+     ],
+     "tip_radius": 0.0057,
+     "wrist_to_tip_rest": 0.18063
+    },
+    "middle": {
+     "hover_tip": [
+      0.007552,
+      0.155275,
+      -0.064256
+     ],
+     "rest_tip_straightish": [
+      0.008144,
+      0.189193,
+      -0.020333
+     ],
+     "root_joint": [
+      0.0065,
+      0.095,
+      0.0
+     ],
+     "segment_lengths": [
+      0.0455,
+      0.028,
+      0.0235
+     ],
+     "reach_max": 0.097,
+     "reach_comfort": [
+      0.06014,
+      0.09215
+     ],
+     "tip_radius": 0.0059,
+     "wrist_to_tip_rest": 0.19046
+    },
+    "ring": {
+     "hover_tip": [
+      -0.016629,
+      0.143408,
+      -0.065992
+     ],
+     "rest_tip_straightish": [
+      -0.019829,
+      0.179982,
+      -0.021455
+     ],
+     "root_joint": [
+      -0.012,
+      0.0905,
+      -0.002
+     ],
+     "segment_lengths": [
+      0.043,
+      0.027,
+      0.0225
+     ],
+     "reach_max": 0.0925,
+     "reach_comfort": [
+      0.05735,
+      0.08787
+     ],
+     "tip_radius": 0.0056,
+     "wrist_to_tip_rest": 0.18234
+    },
+    "pinky": {
+     "hover_tip": [
+      -0.037158,
+      0.11988,
+      -0.059129
+     ],
+     "rest_tip_straightish": [
+      -0.043925,
+      0.151716,
+      -0.021818
+     ],
+     "root_joint": [
+      -0.029,
+      0.0815,
+      -0.006
+     ],
+     "segment_lengths": [
+      0.034,
+      0.0205,
+      0.0195
+     ],
+     "reach_max": 0.074,
+     "reach_comfort": [
+      0.04588,
+      0.0703
+     ],
+     "tip_radius": 0.005,
+     "wrist_to_tip_rest": 0.15945
+    }
+   },
+   "hover_lowest_fingertip_z": -0.06599,
+   "note": "hover_tip = fingertip position in Ctrl space for the relaxed hover pose"
+  }
+ },
+ "middle_tip_from_wrist_crease_m": 0.1865
+}
