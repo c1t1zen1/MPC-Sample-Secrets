@@ -127,7 +127,32 @@
   cap.innerHTML = "16 pads, one tree<br><b>tap any pad</b> · it knows the tune";
   tree.appendChild(cap);
   const meta = hero.querySelector(".updated-note") || hero.lastElementChild;
-  innerWidth > 1100 ? hero.appendChild(tree) : meta.after(tree);
+  const h1 = hero.querySelector("h1");
+
+  /* Sit the tree just under the title on the right, with only the star allowed to touch the title.
+     If that would cover any text at this width, drop it into the flow under the UPDATED note instead. */
+  function lineRects(el) {
+    const r = document.createRange(); r.selectNodeContents(el);
+    return Array.from(r.getClientRects());
+  }
+  function overlaps(a, b) { return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top; }
+  function inline() { tree.classList.add("inline"); tree.style.top = ""; meta.after(tree); }
+  function placeTree() {
+    if (innerWidth <= 1100 || !h1) return inline();
+    tree.classList.remove("inline");
+    if (tree.parentNode !== hero || tree.nextSibling) hero.appendChild(tree);
+    tree.style.top = (h1.offsetTop + h1.offsetHeight - 26) + "px";
+    const t = tree.getBoundingClientRect();
+    const body = { left: t.left, right: t.right, top: t.top + 30, bottom: t.bottom }; /* everything below the star */
+    const text = [h1, hero.querySelector(".lede"), meta].filter(Boolean).flatMap(lineRects)
+      .concat(Array.from(hero.querySelectorAll(".meta-row .chip, .xmas-ribbon")).map((e) => e.getBoundingClientRect()));
+    if (text.some((r) => overlaps(r, body))) inline();
+  }
+  hero.appendChild(tree);
+  placeTree();
+  let placeT = 0;
+  addEventListener("resize", () => { clearTimeout(placeT); placeT = setTimeout(placeTree, 120); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeTree);
 
   /* twinkle */
   function twinkle() { pads.forEach((p) => p.classList.toggle("lit", Math.random() < .55)); }

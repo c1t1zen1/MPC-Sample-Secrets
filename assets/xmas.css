@@ -50,7 +50,7 @@ body.xmas .hero > *:not(.xmas-snow):not(.xmas-tree) { position: relative; z-inde
 
 /* 16 pads, one tree: tap any pad to play the next note */
 .xmas-tree {
-  position: absolute; right: 0; top: 64px; width: 230px; z-index: 2;
+  position: absolute; right: 0; top: 64px; width: 230px; z-index: 2; /* top is set by xmas.js */
   display: flex; flex-direction: column; align-items: center; gap: 6px; user-select: none;
 }
 .xmas-tree .star {
@@ -72,10 +72,8 @@ body.xmas .hero > *:not(.xmas-snow):not(.xmas-tree) { position: relative; z-inde
 .xmas-tree .cap { font: 600 .62rem/1.3 var(--mono); letter-spacing: .14em; color: var(--ink-faint); text-transform: uppercase; text-align: center; margin-top: 4px; }
 .xmas-tree .cap b { color: var(--green); }
 
-@media (max-width: 1100px) {
-  .xmas-tree { position: relative; right: auto; top: auto; width: auto; margin: 22px 0 0; align-items: flex-start; }
-  .xmas-tree .cap { text-align: left; }
-}
+.xmas-tree.inline { position: relative; right: auto; top: auto; width: auto; margin: 22px 0 0; align-items: flex-start; }
+.xmas-tree.inline .cap { text-align: left; }
 
 @media (prefers-reduced-motion: reduce) {
   .xmas-tree .star { animation: none; }
