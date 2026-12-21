@@ -35,7 +35,7 @@ body.xmas .hero > *:not(.xmas-snow):not(.xmas-tree) { position: relative; z-inde
 
 /* Ribbon above the title */
 .xmas-ribbon {
-  display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 14px 0 0;
+  display: flex; width: fit-content; max-width: 100%; align-items: center; gap: 10px; flex-wrap: wrap; margin: 14px 0 0;
   font: 700 .72rem/1.2 var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--ink);
   padding: 7px 12px; border-radius: 8px;
   background: repeating-linear-gradient(135deg, rgba(228,0,43,.22) 0 12px, rgba(57,224,138,.14) 12px 24px);
