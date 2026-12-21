@@ -73,6 +73,36 @@
   document.addEventListener("visibilitychange", () => { if (document.hidden) cancelAnimationFrame(raf); else if (snowOn) { cancelAnimationFrame(raf); tick(); } });
   setSnow(snowOn);
 
+  /* ---- Santa hat on the logo ---- */
+  const mark = document.querySelector(".brand-mark");
+  if (mark) {
+    mark.insertAdjacentHTML("beforeend",
+      '<svg class="xmas-hat" viewBox="0 0 44 34" aria-hidden="true" focusable="false">' +
+      '<defs><linearGradient id="xh-red" x1="0" y1="0" x2="1" y2="1">' +
+      '<stop offset="0" stop-color="#ff4d63"/><stop offset=".55" stop-color="#e4002b"/><stop offset="1" stop-color="#9c0020"/></linearGradient></defs>' +
+      '<path d="M6 25 C7 14 14 5.5 25 4.2 C32 3.4 37.5 7 39 13 C35.5 10.6 31.6 11.2 30 14.2 C29.2 18 30 22 32.5 25 Z" fill="url(#xh-red)"/>' +
+      '<path d="M25 4.2 C32 3.4 37.5 7 39 13 C35.5 10.6 31.6 11.2 30 14.2 C29 10 27.5 6.8 25 4.2 Z" fill="#000" opacity=".22"/>' +
+      '<rect x="2.5" y="22" width="33" height="9.5" rx="4.75" fill="#f4f1ec"/>' +
+      '<path d="M6 24.5 h26" stroke="#d9d4cc" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="1.5 2.6"/>' +
+      '<circle cx="39" cy="14" r="4.8" fill="#fff"/><circle cx="37.6" cy="12.6" r="1.6" fill="#e9e5df"/>' +
+      '</svg>');
+  }
+
+  /* ---- chaser lights: bulb i glows in step i % 3, so the lit third walks left to right ---- */
+  const bar = document.querySelector(".topbar");
+  if (bar) {
+    const lights = document.createElement("div");
+    lights.className = "xmas-lights";
+    lights.setAttribute("aria-hidden", "true");
+    const cols = ["var(--red)", "var(--amber)", "var(--green)", "var(--blue)"], D = 3;
+    let html = "";
+    for (let i = 0; i < 170; i++) {
+      html += '<i style="--c:' + cols[i % 4] + ';--d:' + D + 's;--delay:' + ((i % 3) * D / 3 - D).toFixed(2) + 's"></i>';
+    }
+    lights.innerHTML = html;
+    bar.appendChild(lights);
+  }
+
   /* ---- 16 pads, one tree ---- */
   const tree = document.createElement("div");
   tree.className = "xmas-tree no-print";

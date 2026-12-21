@@ -75,15 +75,15 @@ MPC.NEWS = [
 /* Featured videos. id = YouTube video ID. First entry is shown large. Nine fills the grid (one big, eight small).
    Older views are rounded, read 2026-11-29 from search-result cards; the December picks have no count yet. */
 MPC.VIDEOS = [
-  { id: "eC2vNChCAJM", t: "MPC Sample | Where Beats are Born", ch: "Akai Professional", date: "Mar 2026", views: "~294K views", why: "Akai's launch film. The machine at its most cinematic." },
   { id: "dydr8onfQ5k", t: "Sequential Fourm + MPC Sample: Full Uncut Session", ch: "Retrothusiast", date: "Dec 2026", views: "", why: "New: a full uncut jam pairing the Sample with Sequential's analog poly." },
+  { id: "v4fTNV03Bqk", t: "I Tested The MPC Sample 1.4 Firmware So You Don't Have To", ch: "Ave Mcree", date: "Late 2026", views: "", why: "New: a hands-on run through everything firmware 1.4 added." },
+  { id: "z-iufwscSiQ", t: "Melodee for the MPC Sample: 16 tracks, plug-ins and a looper", ch: "Keremimo", date: "Nov 2026", views: "", why: "New: the replacement OS from its own developer, with multisample kits and a 4-track looper." },
   { id: "OGM6jHJPWvw", t: "MPC Sample Beat, LIVE Guitar + Bass (Full Process)", ch: "Globe makes beats", date: "2026", views: "", why: "New: live guitar and bass recorded into the box, then the whole beat built around them." },
+  { id: "ln9xuQHXTCk", t: "MPC Sample – The $400 Sampling Beast", ch: "Accurate Beats", date: "Spring 2026", views: "~134K views", why: "Chop, sequence, perform: the sampler showing off." },
+  { id: "ozKnZerntXU", t: "MPC Sample | Deep Hypnotic Techno", ch: "Mutlu Karaköse", date: "Spring 2026", views: "~39K views", why: "No talking, just a hypnotic techno set. It's not only for boom-bap." },
   { id: "eXUSWeXOpGA", t: "MPC Sample with Dibia$e", ch: "Akai Professional", date: "Apr 2026", views: "~186K views", why: "A lo-fi heavyweight flips samples into a beat in five minutes." },
   { id: "CMX21Grvuuc", t: "Demo and Overview with DIBIA$E", ch: "Guitar Center", date: "Mar 2026", views: "~208K views", why: "The biggest third-party video: beats built live, start to finish." },
-  { id: "z-iufwscSiQ", t: "Melodee for the MPC Sample: 16 tracks, plug-ins and a looper", ch: "Keremimo", date: "Nov 2026", views: "", why: "New: the replacement OS from its own developer, with multisample kits and a 4-track looper." },
-  { id: "v4fTNV03Bqk", t: "I Tested The MPC Sample 1.4 Firmware So You Don't Have To", ch: "Ave Mcree", date: "Late 2026", views: "", why: "New: a hands-on run through everything firmware 1.4 added." },
-  { id: "ln9xuQHXTCk", t: "MPC Sample – The $400 Sampling Beast", ch: "Accurate Beats", date: "Spring 2026", views: "~134K views", why: "Chop, sequence, perform: the sampler showing off." },
-  { id: "ozKnZerntXU", t: "MPC Sample | Deep Hypnotic Techno", ch: "Mutlu Karaköse", date: "Spring 2026", views: "~39K views", why: "No talking, just a hypnotic techno set. It's not only for boom-bap." }
+  { id: "eC2vNChCAJM", t: "MPC Sample | Where Beats are Born", ch: "Akai Professional", date: "Mar 2026", views: "~294K views", why: "Akai's launch film. The machine at its most cinematic." }
 ];
 
 /* Short-form and social picks (linked, not embedded). */
