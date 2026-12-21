@@ -5,14 +5,14 @@
 /* Santa hat on the pad logo */
 body.xmas .brand-mark { position: relative; }
 body.xmas .brand-mark::before {
-  content: ""; position: absolute; left: 4px; top: -13px; width: 24px; height: 16px;
+  content: ""; position: absolute; left: 5px; top: -9px; width: 21px; height: 12px;
   background: linear-gradient(160deg, #ff2a4a, var(--red) 60%, #a8001f);
   clip-path: polygon(0 100%, 100% 100%, 78% 10%, 40% 0);
   transform: rotate(14deg); transform-origin: 50% 100%;
 }
 body.xmas .brand-mark::after {
   content: ""; position: absolute; left: 1px; top: 1px; width: 28px; height: 6px; border-radius: 4px;
-  background: #f4f1ec; box-shadow: 21px -15px 0 -1px #f4f1ec;
+  background: #f4f1ec; box-shadow: 19px -10px 0 -1px #f4f1ec;
 }
 
 /* String of pad-coloured lights under the top bar */
@@ -34,7 +34,8 @@ body.xmas .topbar::before {
 
 /* Snow over the hero only, so it never sits on top of the reading */
 .xmas-snow { position: absolute; inset: 0 -16px; width: calc(100% + 32px); height: 100%; pointer-events: none; z-index: 0; }
-body.xmas .hero > *:not(.xmas-snow) { position: relative; z-index: 1; }
+body.xmas .hero { position: relative; }
+body.xmas .hero > *:not(.xmas-snow):not(.xmas-tree) { position: relative; z-index: 1; }
 
 /* Ribbon above the title */
 .xmas-ribbon {
