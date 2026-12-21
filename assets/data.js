@@ -4,7 +4,7 @@
 
 window.MPC = window.MPC || {};
 
-MPC.SYNC = { date: "2026-11-29", fw: "1.4.0", build: "1.4.0", manual: "v1.4.0 (RevA)", next: "late December 2026" };
+MPC.SYNC = { date: "2026-12-21", fw: "1.4.0", build: "1.4.0.8", manual: "v1.4.0 (RevA)", next: "late January 2027" };
 
 /* ---------- sources: key -> {t,u,k} (k = official|verified|community|experimental|press|video) ---------- */
 MPC.SRC = {
@@ -159,7 +159,49 @@ MPC.SRC = {
   vidExp: { t: "EXPANSIONS ON THE MPC SAMPLE?! (DJ Ave McRee)", u: "https://www.youtube.com/watch?v=9mCkKUWh8FE", k: "video" },
   vidChop: { t: "Getting Started with MPC Sample: Chop Mode", u: "https://www.youtube.com/watch?v=-_KNPLI-JVc", k: "video" },
   vidWarp: { t: "How To Warp Sample Chops in MPC Sample", u: "https://www.youtube.com/watch?v=53e2zOjvsG0", k: "video" },
-  vidBeat: { t: "Turn your sample chops into a beat", u: "https://www.youtube.com/watch?v=axbcUpuS6eI", k: "video" }
+  vidBeat: { t: "Turn your sample chops into a beat", u: "https://www.youtube.com/watch?v=axbcUpuS6eI", k: "video" },
+  /* December 2026 */
+  issue1: { t: "Our issue #1: Peyton-C on MPC Sample emulation in QEngine", u: "https://github.com/c1t1zen1/MPC-Sample-Secrets/issues/1", k: "community" },
+  mpcsdk: { t: "inmusic-software/mpc-sdk (MIT reference kit)", u: "https://github.com/inmusic-software/mpc-sdk", k: "official" },
+  rs16: { t: "mpc-remote-screen changelog (1.6.0)", u: "https://raw.githubusercontent.com/inmusic-software/mpc-remote-screen/main/CHANGELOG.md", k: "official" },
+  synthtopiaGuides: { t: "Synthtopia: free guides to building MPC plugins (8 Dec)", u: "https://www.synthtopia.com/content/2026/12/08/free-guides-show-you-how-to-build-custom-plugins-for-akai-mpc-hardware/", k: "press" },
+  synthtopia311: { t: "Synthtopia: MPC 3.11 (16 Dec)", u: "https://www.synthtopia.com/content/2026/12/16/akai-mpc-os-3-11-pitch-to-midi-new-synthesis-euclidean-sequencing/", k: "press" },
+  synthanatomy14: { t: "Synth Anatomy on MPC Sample 1.4", u: "https://synthanatomy.com/2026/11/akai-mpc-sample-hardware-sampler-inspired-by-the-mpc60-and-mpc3000.html", k: "press" },
+  sos14: { t: "Sound On Sound: Akai update MPC Sample", u: "https://www.soundonsound.com/news/akai-update-mpc-sample", k: "press" },
+  audiotech14: { t: "AudioTechnology: MPC Sample firmware update", u: "https://www.audiotechnology.com/by-brand/akai-pro/mpc-sample-firmware-update", k: "press" },
+  bpb14: { t: "Bedroom Producers Blog: MPC Sample update", u: "https://bedroomproducersblog.com/2026/11/28/akai-professional-mpc-sample-update/", k: "press" },
+  djmag14: { t: "DJ Mag: user-built effects on the MPC Sample (9 Dec)", u: "https://djmag.com/tech/akai-professional-adds-user-built-effects-mpc-sample", k: "press" },
+  btbu14: { t: "Beat The Blockup: 1.4 custom plugins and pad resampling", u: "https://www.beattheblockup.com/post/akai-mpc-sample-1-4-update-custom-plugins-pad-resampling.html", k: "press" },
+  btbuDev: { t: "Beat The Blockup: 1.4 Developer Enhancements guide", u: "https://www.beattheblockup.com/post/mpc-sample-1-4-developer-enhancements-custom-knob-fx-remote-screen.html", k: "press" },
+  sunwarper14: { t: "Sunwarper: I finally tried update 1.4 (18 Dec)", u: "https://www.sunwarper.com/post/so-i-finally-tried-mpc-sample-update-1-4-it-fixes-one-of-my-biggest-complaints", k: "community" },
+  attackBest: { t: "Attack: The Best Gear of 2026", u: "https://www.attackmagazine.com/reviews/the-best/the-best-gear-of-2026/", k: "press" },
+  mrReverb: { t: "MusicRadar: Reverb's 2026 bestsellers", u: "https://www.musicradar.com/music-tech/this-usd50-synth-just-crashed-reverbs-2026-bestsellers-list-and-its-only-been-out-for-six-months", k: "press" },
+  noiseharmony: { t: "Noise Harmony: music gifts for producers 2026", u: "https://www.noiseharmony.com/post/music-gifts-producers-creators-2026", k: "press" },
+  awesome: { t: "awesome-mpc-sample (curated list)", u: "https://github.com/mattaereal/awesome-mpc-sample", k: "community" },
+  awesomeCrash: { t: "awesome-mpc-sample: troubleshooting crashes", u: "https://github.com/mattaereal/awesome-mpc-sample/blob/main/docs/troubleshooting-crashes.md", k: "community" },
+  custommpc: { t: "CUSTOM MPC: MPC Sample mods catalog", u: "https://custommpc.com/mods/mpc-sample/", k: "community" },
+  openmpcCat: { t: "Open MPC catalog", u: "https://open-mpc.github.io/", k: "community" },
+  mpselector: { t: "MP Selector (fomoPhil)", u: "https://github.com/fomoPhil/mpselector", k: "community" },
+  sampqolLog: { t: "SampQOL OS changelog", u: "https://beatops.io/sampqol/changelog", k: "community" },
+  minimod: { t: "MINIMOD (ioma8)", u: "https://github.com/ioma8/mpc-minimod", k: "community" },
+  gridzilla: { t: "GRIDZILLA 1.4", u: "https://github.com/ZootedandRebooted/GRIDZILLA-1.4", k: "community" },
+  consolempc: { t: "Console for the Sample (briwil)", u: "https://github.com/briwil/console-mpc", k: "community" },
+  samplos: { t: "SamplOS releases", u: "https://github.com/AldanisVigo/SamplOS-Releases", k: "experimental" },
+  hsfx: { t: "Henry Skillz: 16 free Knob FX", u: "https://github.com/Holla-Back-Entertainment/hs-mpc-free", k: "community" },
+  genloss: { t: "GreasyCratez GenLoss", u: "https://github.com/GreasyCratez/GenLoss", k: "community" },
+  ringlet: { t: "Ringlet: a Rings-style resonator Knob FX", u: "https://github.com/krisajenkins/mpc-sample", k: "community" },
+  forumAltOS: { t: "MPC-Forums: Alternative OS thread", u: "https://www.mpc-forums.com/viewtopic.php?t=221098", k: "community" },
+  forumConsole: { t: "MPC-Forums: Console for the Sample", u: "https://www.mpc-forums.com/viewtopic.php?t=221243", k: "community" },
+  fingerdrum: { t: "fingerdrum.io: MPC Sample page", u: "https://fingerdrum.io/controllers/akai-mpc-sample", k: "community" },
+  printStand: { t: "Printables: MPC Sample stand for Arturia PolyBrute", u: "https://www.printables.com/model/1749552-mpc-sample-stand-for-arturia-polybrute", k: "community" },
+  tracklibXmas: { t: "Tracklib: best Christmas instrumental music for sampling", u: "https://www.tracklib.com/blog/best-christmas-instrumental-music-for-sampling", k: "press" },
+  microchopXmas: { t: "Micro-Chop: you should consider making a Christmas beat tape", u: "https://microchop.substack.com/p/you-should-consider-making-a-christmas", k: "press" },
+  matrixFourm: { t: "MATRIXSYNTH: Sequential Fourm + MPC Sample uncut", u: "https://www.matrixsynth.com/2026/12/sequential-fourm-mpc-sample-uncut-how.html", k: "video" },
+  vidAkai14: { t: "Akai: MPC Sample 1.4 walkthrough", u: "https://www.youtube.com/watch?v=o71y_569CtE", k: "video" },
+  vidDev14: { t: "Akai: 1.4 Developer Enhancements", u: "https://www.youtube.com/watch?v=0g5Hacwkqkg", k: "video" },
+  vidQolTut: { t: "MaxRayMusic: MPC SampQOL tutorial", u: "https://www.youtube.com/watch?v=jXGduZdZpCE", k: "video" },
+  vidRhythmerJungle: { t: "RHYTHMER OS: ambient acid jungle", u: "https://www.youtube.com/watch?v=6KtXy0V8mQQ", k: "video" },
+  vidReSampled: { t: "This free mod makes the MPC Sample work like a classic MPC", u: "https://www.youtube.com/watch?v=zoSEjotIx2w", k: "video" }
 };
 
 /* ---------- the shortcut codex ----------

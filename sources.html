@@ -84,7 +84,7 @@
         <div class="grid g2">
           <ul class="links rv">
             <li><a class="ln" data-href="forum"><span class="ic fo">MPF</span><b>MPC-Forums › MPC Sample board</b><span>Epicenter. Includes briwil78's "MPC Sample (AC50): early firmware/hardware findings" thread (from 20 Sep 2026), where root access was worked out with vinylstyle and puckcv.</span></a></li>
-            <li><a class="ln" data-href="forumaltos"><span class="ic fo">MOD</span><b>MPC Modding › Alternative OS for MPC Sample</b><span>Custom-OS discussion.</span></a></li>
+            <li><a class="ln" data-href="forumaltos"><span class="ic fo">MOD</span><b>MPC Modding › Alternative OS for MPC Sample</b><span>Custom-OS discussion, busy through December.</span></a><div class="alt"><a class="src" data-s="forumAltOS">THREAD</a><a class="src" data-s="forumConsole">CONSOLE</a><a class="src" data-s="forum600s">MPC 600 S</a></div></li>
             <li><a class="ln" data-href="forumbugs"><span class="ic fo">BUG</span><b>MPC Sample: Bugs and fixes</b><span>Running bug list with user workarounds.</span></a></li>
             <li><a class="ln" data-href="forum13"><span class="ic fo">1.3</span><b>Firmware 1.3.0 thread</b><span>Update reports, including the muted-speaker scare.</span></a></li>
             <li><a class="ln" data-href="forumlinux"><span class="ic fo">LNX</span><b>Updating from Linux</b><span>usb0 / IP-address workarounds.</span></a><div class="alt"><a class="src" data-s="manjaro">MANJARO</a></div></li>
@@ -100,12 +100,13 @@
       </section>
 
       <section id="repos" class="section">
-        <div class="section-head"><span class="idx">5.3</span><h2 data-decrypt>GitHub repos</h2><p>Found by searching GitHub for the hardware. Grouped by what they let you do. None of them ship Akai firmware. Star counts and dates were checked on 29 Nov 2026.</p></div>
+        <div class="section-head"><span class="idx">5.3</span><h2 data-decrypt>GitHub repos</h2><p>Found by searching GitHub for the hardware. Grouped by what they let you do. None of them ship Akai firmware. Star counts and dates were checked on 29 Nov 2026; the December group was added on 21 Dec.</p></div>
         <h3>Official: inMusic on GitHub <span class="badge b-official">new Nov 2026</span></h3>
         <ul class="links grid g2 rv" style="margin-bottom:18px">
           <li><a class="ln" data-href="sdk"><span class="ic gh">GH</span><b>inmusic-software/mpc-plugin-builder-sdk</b><span>Build MPC plugins with an AI coding agent. MIT. Knob FX on the MPC Sample from fw 1.4.</span></a></li>
           <li><a class="ln" data-href="az0x"><span class="ic gh">GH</span><b>inmusic-software/az0x-open-source</b><span>GPL/LGPL Linux components for MPC Sample 1.3.0 and the G1/G2 MPCs.</span></a></li>
-          <li><a class="ln" data-href="remotescreen"><span class="ic gh">GH</span><b>inmusic-software/mpc-remote-screen</b><span>Desktop viewer for the 1.4 Remote Screen developer tool.</span></a></li>
+          <li><a class="ln" data-href="remotescreen"><span class="ic gh">GH</span><b>inmusic-software/mpc-remote-screen</b><span>Desktop viewer for the 1.4 Remote Screen developer tool. 1.6.0 adds an SSH Terminal button and shortcuts.</span></a><div class="alt"><a class="src" data-s="rs16">CHANGELOG</a></div></li>
+          <li><a class="ln" data-href="mpcsdk"><span class="ic gh">GH</span><b>inmusic-software/mpc-sdk</b><span>New 15 Dec: MIT reference kit for MPC file formats, protocols and launchers.</span></a></li>
           <li><a class="ln" data-href="edisksd"><span class="ic gh">GH</span><b>inmusic-software/edisksd</b><span>LGPL-2.1 disk daemon for embedded Linux.</span></a></li>
         </ul>
         <h3>The November mod wave <span class="badge b-community">new</span></h3>
@@ -122,6 +123,21 @@
           <li><a class="ln" data-href="tracker"><span class="ic gh">GH</span><b>jeffwebb-to/mpc-sample-tracker</b><span>MOD/XM/IT tracker on the pads.</span></a></li>
           <li><a class="ln" data-href="mpdoom"><span class="ic gh">GH</span><b>fomoPhil/mp-doom</b><span>DOOM. On an MPC. GPL-2.0.</span></a></li>
           <li><a class="ln" data-href="openmpc"><span class="ic gh">GH</span><b>open-mpc/mpc-vst-plugins</b><span>Open MPC plugins, with an MPC Sample porting brief.</span></a></li>
+        </ul>
+        <h3>December: 1.4 mods, Knob FX &amp; catalogs <span class="badge b-community">new Dec 2026</span></h3>
+        <ul class="links grid g2 rv" style="margin-bottom:18px">
+          <li><a class="ln" data-href="qengine"><span class="ic gh">GH</span><b>Peyton-C/QEngine</b><span>Now boots MPC Sample 1.3.0 in QEMU, with host audio and a virtual panel. MIT.</span></a><div class="alt"><a class="src" data-s="issue1">OUR ISSUE #1</a></div></li>
+          <li><a class="ln" data-href="minimod"><span class="ic gh">GH</span><b>ioma8/mpc-minimod</b><span>Small Rust fixes for 1.3.0.12 and 1.4.0.8. MIT.</span></a></li>
+          <li><a class="ln" data-href="gridzilla"><span class="ic gh">GH</span><b>GRIDZILLA 1.4</b><span>Grid editor, arranger and mixer for 1.4.0.8. Compiled code only.</span></a></li>
+          <li><a class="ln" data-href="consolempc"><span class="ic gh">GH</span><b>briwil/console-mpc</b><span>8-track groovebox and tape recorder for 1.3.0. GPL-3.0.</span></a><div class="alt"><a class="src" data-s="forumConsole">FORUM</a></div></li>
+          <li><a class="ln" data-href="samplos"><span class="ic gh">GH</span><b>SamplOS releases</b><span>RAM-booted sampler OS. Its README warns it can brick.</span></a></li>
+          <li><a class="ln" data-href="hsfx"><span class="ic gh">GH</span><b>Henry Skillz: hs-mpc-free</b><span>16 free Knob FX, 8 with MIT source.</span></a></li>
+          <li><a class="ln" data-href="genloss"><span class="ic gh">GH</span><b>GreasyCratez/GenLoss</b><span>One of dozens of MIT effects from GreasyCratez.</span></a></li>
+          <li><a class="ln" data-href="ringlet"><span class="ic gh">GH</span><b>krisajenkins/mpc-sample (Ringlet)</b><span>A Rings-style resonator Knob FX.</span></a></li>
+          <li><a class="ln" data-href="awesome"><span class="ic gh">GH</span><b>mattaereal/awesome-mpc-sample</b><span>Curated list, 1.4.0.8 SD-setup guide and a crash-fix doc.</span></a><div class="alt"><a class="src" data-s="awesomeCrash">CRASH FIXES</a></div></li>
+          <li><a class="ln" data-href="custommpc"><span class="ic to">WEB</span><b>CUSTOM MPC</b><span>70 MPC Sample mod listings, one page each.</span></a></li>
+          <li><a class="ln" data-href="openmpcCat"><span class="ic to">WEB</span><b>Open MPC catalog</b><span>Plugins and tools from the open-mpc project.</span></a></li>
+          <li><a class="ln" data-href="sampqolLog"><span class="ic to">TXT</span><b>SampQOL changelog</b><span>0.5.x: one card for 1.3 and 1.4, Knob FX, MIDI Learn.</span></a></li>
         </ul>
         <h3>Reverse engineering &amp; firmware</h3>
         <ul class="links grid g2 rv" style="margin-bottom:18px">
@@ -154,13 +170,18 @@
         <ul class="links grid g3 rv">
           <li><a class="ln" data-href="openaz0x"><span class="ic gh">GH</span><b>openAZ0x/meta-az0x</b><span>Yocto BSP for inMusic EngineOS hardware.</span></a></li>
           <li><a class="ln" data-href="prime4"><span class="ic gh">GH</span><b>Denon Prime 4+ research</b><span>Test-app launcher findings on Engine OS.</span></a></li>
-          <li><a class="ln" data-href="qengine"><span class="ic gh">GH</span><b>QEngine</b><span>Engine OS under QEMU.</span></a></li>
+          <li><a class="ln" data-href="qengine"><span class="ic gh">GH</span><b>QEngine</b><span>Engine OS under QEMU, and now the MPC Sample too.</span></a></li>
         </ul>
       </section>
 
       <section id="press" class="section">
         <div class="section-head"><span class="idx">5.4</span><h2 data-decrypt>Press &amp; reviews</h2></div>
         <ul class="links grid g2 rv">
+          <li><a class="ln" data-href="attackBest"><span class="ic pr">NEW</span><b>Attack: The Best Gear of 2026</b><span>The MPC Sample makes the year-end list (17 Dec).</span></a><div class="alt"><a class="src" data-s="mrReverb">REVERB TOP 20</a><a class="src" data-s="noiseharmony">GIFT GUIDE</a></div></li>
+          <li><a class="ln" data-href="djmag14"><span class="ic pr">NEW</span><b>DJ Mag: user-built effects</b><span>The Knob FX scene, 9 Dec.</span></a><div class="alt"><a class="src" data-s="synthtopiaGuides">SYNTHTOPIA</a><a class="src" data-s="btbuDev">BTBU</a></div></li>
+          <li><a class="ln" data-href="sos14"><span class="ic pr">SOS</span><b>Sound On Sound: the 1.4 update</b><span>Plus AudioTechnology, Bedroom Producers Blog and Synth Anatomy.</span></a><div class="alt"><a class="src" data-s="audiotech14">AT</a><a class="src" data-s="bpb14">BPB</a><a class="src" data-s="synthanatomy14">SA</a></div></li>
+          <li><a class="ln" data-href="sunwarper14"><span class="ic pr">TXT</span><b>Sunwarper: I finally tried 1.4</b><span>An owner's take on what it fixes (18 Dec).</span></a><div class="alt"><a class="src" data-s="btbu14">BTBU 1.4</a></div></li>
+          <li><a class="ln" data-href="tracklibXmas"><span class="ic pr">♪</span><b>Holiday flips: Christmas instrumentals to sample</b><span>Tracklib's list, plus Micro-Chop on making a Christmas beat tape.</span></a><div class="alt"><a class="src" data-s="microchopXmas">MICRO-CHOP</a></div></li>
           <li><a class="ln" data-href="fader14"><span class="ic pr">NEW</span><b>The FADER: firmware 1.4</b><span>Community-built effects, with Andy Mac on why.</span></a><div class="alt"><a class="src" data-s="sonic14">SONICSTATE</a><a class="src" data-s="matrix14">MATRIXSYNTH</a></div></li>
           <li><a class="ln" data-href="mrsdk"><span class="ic pr">MR</span><b>MusicRadar: vibe-code plugins with Akai's SDK</b><span>The Plugin Builder SDK explained.</span></a><div class="alt"><a class="src" data-s="synthtopia3101">SYNTHTOPIA</a><a class="src" data-s="sonic3101">SONICSTATE</a></div></li>
           <li><a class="ln" data-href="cdmnamm"><span class="ic pr">CDM</span><b>CDM: inMusic opens up for NAMM</b><span>Creator Lab, open versions of MPC Sample and SampleKey.</span></a><div class="alt"><a class="src" data-s="synthtopiaLab">SYNTHTOPIA</a><a class="src" data-s="gadgeteer">GADGETEER</a></div></li>
@@ -180,6 +201,11 @@
       <section id="videos" class="section">
         <div class="section-head"><span class="idx">5.5</span><h2 data-decrypt>Videos &amp; tutorials</h2></div>
         <ul class="links grid g2 rv">
+          <li><a class="ln" data-href="vidAkai14"><span class="ic yt">▶</span><b>Akai: MPC Sample 1.4 walkthrough</b><span>Everything new in 1.4, from Akai.</span></a><div class="alt"><a class="src" data-s="vidDev14">DEV ENHANCEMENTS</a></div></li>
+          <li><a class="ln" data-href="vidQolTut"><span class="ic yt">▶</span><b>MPC SampQOL tutorial (MaxRayMusic)</b><span>Installing and using the most popular mod.</span></a></li>
+          <li><a class="ln" data-href="vidRhythmerJungle"><span class="ic yt">▶</span><b>RHYTHMER OS: ambient acid jungle</b><span>The Melodee-based OS, making music.</span></a></li>
+          <li><a class="ln" data-href="vidReSampled"><span class="ic yt">▶</span><b>A free mod that makes it work like a classic MPC</b><span>A mod walkthrough on camera.</span></a></li>
+          <li><a class="ln" data-href="matrixFourm"><span class="ic yt">▶</span><b>Sequential Fourm + MPC Sample, uncut</b><span>Also featured on page 01.</span></a></li>
           <li><a class="ln" data-href="vidChop"><span class="ic yt">▶</span><b>Getting Started: Chop Mode</b><span>Slicing across pads, every chop type.</span></a></li>
           <li><a class="ln" data-href="vidWarp"><span class="ic yt">▶</span><b>How to warp sample chops</b><span>Warp modes in practice.</span></a></li>
           <li><a class="ln" data-href="vidBeat"><span class="ic yt">▶</span><b>Turn your chops into a beat</b><span>Full flow, sample to sequence.</span></a></li>
@@ -203,6 +229,7 @@
           <li><a class="ln" href="https://padhead.com" target="_blank" rel="noopener"><span class="ic to">APP</span><b>Padhead</b><span>Chopper with DIG public-domain search and kit export.</span></a></li>
           <li><a class="ln" data-href="helperApp"><span class="ic to">APP</span><b>MPC Sample Helper</b><span>Learn the hidden features.</span></a></li>
           <li><a class="ln" data-href="converter"><span class="ic to">APP</span><b>Padbangers converter</b><span>Project converter landing page.</span></a></li>
+          <li><a class="ln" data-href="fingerdrum"><span class="ic to">WEB</span><b>fingerdrum.io</b><span>A finger-drumming site with an MPC Sample controller page.</span></a></li>
           <li><a class="ln" data-href="audeobox"><span class="ic to">TXT</span><b>Audeobox chop-shop guide</b><span>Threshold-chopping theory.</span></a></li>
           <li><a class="ln" href="hacks.html#webmidi"><span class="ic to">HERE</span><b>Our Web MIDI tester</b><span>Play your MPC Sample from this site.</span></a></li>
         </ul>

@@ -28,7 +28,7 @@ Every claim links to its source, and badges show how well it's verified:
 - **experimental**: inference, or risky
 - **conflict**: official sources disagree
 
-Last sync: 2026-11-29 · firmware 1.4.0 · manual v1.4.0 (RevA). Updated monthly.
+Last sync: 2026-12-21 · firmware 1.4.0 (build 1.4.0.8) · manual v1.4.0 (RevA). Updated monthly.
 
 ## Run it locally
 

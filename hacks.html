@@ -75,9 +75,10 @@
           <div class="card rv">
             <h3>inMusic on GitHub <span class="badge b-official">official</span></h3>
             <ul class="small">
-              <li><a data-href="sdk"></a>: build Linux VST 2.4 effects (and, on big MPCs, instruments) from a plain-language description with an AI coding agent. MIT licence, clean-room headers, ships agent instructions. Launched 12 Nov 2026 with MPC 3.10.1. <a class="src" data-s="mrsdk"></a></li>
+              <li><a data-href="sdk"></a>: build Linux VST 2.4 effects (and, on big MPCs, instruments) from a plain-language description with an AI coding agent. MIT licence, clean-room headers, ships agent instructions. Launched 12 Nov 2026 with MPC 3.10.1. On the Sample a custom effect gets <b>6 parameters</b>: 3 knobs plus 3 more on SHIFT. <a class="src" data-s="mrsdk"></a><a class="src" data-s="synthtopiaGuides"></a></li>
               <li><a data-href="az0x"></a>: the GPL/LGPL Linux layer (Yocto-built kernel, busybox, glibc, ALSA and more) for <b>MPC Sample 1.3.0</b> and the G1/G2 MPCs. Posted 4 Nov 2026 "in compliance with the terms of their various software licenses".</li>
-              <li><a data-href="remotescreen"></a>: the desktop viewer for Remote Screen.</li>
+              <li><a data-href="remotescreen"></a>: the desktop viewer for Remote Screen. 1.6.0 (30 Nov) adds a Terminal button that opens SSH, a frame-rate limit and shortcuts: <kbd class="k">P</kbd> screenshot, <kbd class="k">R</kbd> refresh, <kbd class="k">S</kbd> stats, <kbd class="k">F11</kbd> fullscreen, <kbd class="k">F12</kbd> remote control. <a class="src" data-s="rs16"></a></li>
+              <li><a data-href="mpcsdk"></a>: a new MIT reference kit (15 Dec) for MPC file formats, protocols and launchers, with agent instructions. It says it covers the MPC Sample but not which parts. The same day, Plugin Builder SDK 1.2 added MPE, desktop GUIs and network discovery, mostly for the big MPCs. <a class="src" data-s="synthtopiaGuides"></a></li>
               <li><a data-href="edisksd"></a>: a small LGPL disk daemon for embedded Linux.</li>
             </ul>
             <div class="callout info small"><b>What's still closed</b>The MPC Sample app itself, the sound engines, the plugin host and a buildable firmware image. inMusic says "open to custom coding" versions of MPC Sample and SampleKey are coming, with a Creator Lab for modders at NAMM, Jan 28–30, 2027. <a class="src" data-s="cdmnamm"></a><a class="src" data-s="namm27"></a><a class="src" data-s="gadgeteer"></a></div>
@@ -87,33 +88,60 @@
       </section>
 
       <section id="scene" class="section">
-        <div class="section-head"><span class="idx">4.0b</span><h2 data-decrypt>The November 2026 mod wave</h2><p>Four weeks after root SSH landed, the box has whole replacement operating systems, a boot selector, DOOM and trackers. The community catalog <a data-href="samplemods">samplemods.com</a> listed 111 entries on 29 Nov (20 mods, 12 apps, 17 plugins, 6 Knob FX, 7 games, 30 tools). These are third-party and unsupported: read each README, back up first, and check which firmware it supports.</p></div>
+        <div class="section-head"><span class="idx">4.0b</span><h2 data-decrypt>The mod wave (Nov–Dec 2026)</h2><p>Within weeks of root SSH landing, the box had whole replacement operating systems, a boot selector, DOOM and trackers, and by December most of them had caught up with firmware 1.4. The community catalog <a data-href="samplemods">samplemods.com</a> listed 111 entries on 29 Nov and <b>297</b> on 20 Dec (152 Knob FX, 42 tools, 26 plugins, 24 mods, 22 apps, 13 dev, 11 guides, 7 games). Two new catalogs track it too: <a data-href="custommpc">CUSTOM MPC</a> and <a data-href="awesome">awesome-mpc-sample</a>. These are third-party and unsupported: read each README, back up first, and check which firmware it supports.</p></div>
         <div class="grid g2">
           <div class="card rv">
             <h3>Replacement OSes <span class="badge b-community">community</span></h3>
             <ul class="small">
-              <li><a data-href="sampqol">SampQOL OS</a>: the most-starred mod. 16 drum tracks, step edit, mixer with inserts, 128-slice chop, on-device stems. Closed-source freeware, <b>1.3.0.12 only</b>. <a class="src" data-s="forumQol"></a><a class="src" data-s="vidQol">VIDEO</a></li>
+              <li><a data-href="sampqol">SampQOL OS</a>: the most-starred mod. 16 drum tracks, step edit, mixer with inserts, 128-slice chop, on-device stems. Closed source under its own licence. Since 0.5.0 (3 Dec) one card runs on <b>1.3.0.12 and 1.4.0.8</b>, and on 1.4 the MPC asks at boot whether to start it. 0.5.x adds VST2 Knob FX, MIDI Learn and a 48 kHz USB option (beta). <a class="src" data-s="sampqolLog"></a><a class="src" data-s="forumQol"></a><a class="src" data-s="vidQolTut">VIDEO</a></li>
               <li><a data-href="melodee">Melodee</a>: a 16-track groovebox that replaces the stock app, hosts VST3 / LV2 / CLAP / VST2, reads SFZ, EXS, SF2 and .xpn, song mode with Ableton export. AGPL. Runs on 1.3.0.12 and 1.4.0.x (update Melodee <i>before</i> the firmware). <a class="src" data-s="matrixMelodee"></a><a class="src" data-s="vidMelodee">VIDEO</a></li>
-              <li><a data-href="rhythmer">RHYTHMER OS</a>: built on Melodee, 24 engines and 69 kits, supports 1.4. Early beta. <a class="src" data-s="vidRhythmer">VIDEO</a></li>
-              <li><a data-href="mpc600s">MPC 600 S</a>: an MPC3000-flavoured OS with 96 PPQN timing. MIT. <a class="src" data-s="forum600s"></a><a class="src" data-s="vid600s">VIDEO</a></li>
-              <li><a data-href="ammod">Am MOD</a>: adds arrange, a synth and a piano roll on top of stock. 1.3 only.</li>
+              <li><a data-href="rhythmer">RHYTHMER OS</a>: built on Melodee, 24 engines and 69 kits. 0.5.0 runs on 1.3.0.12, 1.4.0.7 and 1.4.0.8. Early beta. <a class="src" data-s="vidRhythmerJungle">VIDEO</a> <a class="src" data-s="vidRhythmer">VIDEO</a></li>
+              <li><a data-href="mpc600s">MPC 600 S</a>: an MPC3000-flavoured OS with 96 PPQN timing. MIT. v2.3B supports 1.4 with Developer Mode on. <a class="src" data-s="forum600s"></a><a class="src" data-s="vid600s">VIDEO</a></li>
+              <li><a data-href="ammod">Am MOD</a>: adds arrange, a synth and a piano roll on top of stock. r33a has separate 1.3.0.12 and 1.4.0.8 builds, and the 1.4 one needs you to supply the stock 1.3.0.12 app file.</li>
+              <li><a data-href="consolempc">Console</a>: an 8-track groovebox and tape recorder, 1.3.0 only. GPL-3.0. <a class="src" data-s="forumConsole"></a></li>
+              <li><a data-href="samplos">SamplOS</a>: a RAM-booted sampler OS with its own plugin SDK, still in beta. Its README warns <b>it can brick</b> the unit. <a class="src" data-s="forumAltOS"></a></li>
               <li><b>MPC Simple</b> (Mike Feedback): classic-MPC-style OS with CLAP plugins, closed beta, with an open <a data-href="simplesdk">plugin SDK</a>. <a class="src" data-s="vidSimple">VIDEO</a></li>
             </ul>
           </div>
           <div class="card rv">
             <h3>Boot menus, games &amp; dev tools <span class="badge b-community">community</span></h3>
             <ul class="small">
-              <li><a data-href="sampleboot">SampleBoot</a>: one SD card, many OSes. Works on 1.3.0.12 and 1.4.0.8, with an open black-screen issue on real 1.4 hardware. <a class="src" data-s="sampleboot6">#6</a><a class="src" data-s="vidBoot">VIDEO</a></li>
+              <li><a data-href="sampleboot">SampleBoot</a>: one SD card, many OSes. Works on 1.3.0.12 and 1.4.0.8. Use 1.0.5 or later on 1.4, because older builds give a black screen on real units. Its README has a compatibility table for the big mods. <a class="src" data-s="sampleboot6">#6</a><a class="src" data-s="vidBoot">VIDEO</a></li>
               <li><b>DOOM</b>, twice, both on 8 Nov: <a data-href="mpdoom">mp-doom</a> and <a data-href="doom2">mpc-sample-doom</a>. Yes, the pads are the controls.</li>
               <li>Trackers: <a data-href="tracker">MPCTRACKER</a> (MOD/XM/IT) and garrettjwilke's <a data-href="furnace">Furnace port</a>, plus TIC-80 and Cave Story ports built on <a data-href="uikit">mpc-ui-toolkit</a>.</li>
               <li><a data-href="virtualmpc">virtual-mpc-sample</a>: the stock firmware running in QEMU with a browser panel, now with a 1.4.0.8 profile. The shared test bed most of these mods were built on.</li>
-              <li><a data-href="rustsdk">mpc-sample-sdk</a>: a Rust SDK for mods on 1.3.0.12 and 1.4.0.8.</li>
+              <li><a data-href="rustsdk">mpc-sample-sdk</a>: a Rust SDK for mods on 1.3.0.12 and 1.4.0.8, picked with a <code>fw-1-3</code> / <code>fw-1-4</code> feature flag.</li>
+              <li><a data-href="minimod">MINIMOD</a>: small Rust fixes for 1.3.0.12 and 1.4.0.8, with optional on-device dictation. MIT.</li>
+              <li><a data-href="gridzilla">GRIDZILLA 1.4</a>: a grid editor, arranger and mixer for 1.4.0.8. It ships compiled code only, and R3 installs over an existing admin SSH connection from a Mac or Linux computer.</li>
+              <li><a data-href="qengine">QEngine</a>: runs inMusic operating systems in QEMU and now boots <b>MPC Sample 1.3.0</b> to the sample trim screen. The main branch adds host audio and a virtual panel you drive by writing commands like <code>pad 6 120</code> to <code>/run/mpcsurface.fifo</code>. No 1.4 support yet, no factory library, and you supply your own Akai updater. Tip from Peyton-C in <a data-href="issue1">our issue #1</a>.</li>
               <li><a data-href="openmpc">open-mpc/mpc-vst-plugins</a>: an MPC Sample porting brief with the clearest hardware summary yet.</li>
             </ul>
           </div>
         </div>
-        <div class="callout danger small rv"><b>Before you update to 1.4</b>samplemods.com warns that firmware 1.4.x breaks many mods and advises staying on 1.3.0.12 if you rely on them. Mods that patch the 1.3 stock app (SampQOL, Am MOD) don't run on 1.4. Under the hood, 1.4 moved to a 6.18 kernel with a LoadPin policy (no loading your own kernel drivers), fixed audio at 44.1 kHz and moved the settings file. SampleBoot's README also says the unit <b>permanently records</b> that Developer Mode was ever switched on (unconfirmed by Akai). The LoadPin and 44.1 kHz changes are tracked as an open issue on Akai's own source repo. <a class="src" data-s="samplemods"></a><a class="src" data-s="sampleboot"></a><a class="src" data-s="openmpc"></a><a class="src" data-s="az0xIssue2"></a></div>
-        <div class="callout small rv"><b>Data-loss warnings from the READMEs</b>SampQOL: a failed project load can delete samples. Am MOD: beta Arrange data is dropped if stock firmware re-saves the project. Melodee 0.7.1 and older won't start on 1.4.0.8. No new bricks were reported between 26 Oct and 29 Nov.</div>
+        <div class="grid g2" style="margin-top:16px">
+          <div class="card rv">
+            <h3>The Knob FX boom <span class="badge b-community">community</span></h3>
+            <ul class="small">
+              <li>samplemods.com lists <b>152</b> Knob FX built with Akai's SDK. They need firmware 1.4 with Custom Plug-In Support on.</li>
+              <li><a data-href="hsfx">Henry Skillz</a>: 16 free effects, 8 of them MIT with source. samplemods lists SampQOL 0.5.2 as a requirement.</li>
+              <li><a data-href="genloss">GreasyCratez</a>: dozens of MIT effects, one repo each. GenLoss was tested on an MPC Key 61, not on a Sample.</li>
+              <li><a data-href="ringlet">Ringlet</a>: a resonator in the style of Mutable Instruments Rings.</li>
+              <li>Desktop VST builds won't load, and effects run inside the MPC app, so a bad one can crash it. <a class="src" data-s="awesomeCrash"></a><a class="src" data-s="djmag14">PRESS</a></li>
+            </ul>
+          </div>
+          <div class="card rv">
+            <h3>Where to keep up <span class="badge b-community">community</span></h3>
+            <ul class="small">
+              <li><a data-href="samplemods">samplemods.com</a>: the biggest catalog, with CC BY 4.0 data.</li>
+              <li><a data-href="custommpc">CUSTOM MPC</a>: 70 MPC Sample listings with a page per mod. Some "checked" dates trail the releases, so confirm on each project's own page.</li>
+              <li><a data-href="awesome">awesome-mpc-sample</a>: a curated list with a 1.4.0.8 SD-setup guide and a crash-fix doc.</li>
+              <li><a data-href="openmpcCat">Open MPC catalog</a> and the MPC-Forums <a data-href="forumAltOS">Alternative OS thread</a>.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout danger small rv"><b>Before you update to 1.4</b>samplemods.com warns that firmware 1.4.x breaks many mods and advises staying on 1.3.0.12 if you rely on them. By December most of the big mods had 1.4 builds, but some are still 1.3-only, including MPCTRACKER, Console and mpc-sample-root-ssh, and QEngine only emulates 1.3. Under the hood, 1.4 moved to a 6.18 kernel with a LoadPin policy (no loading your own kernel drivers), fixed audio at 44.1 kHz and moved the settings file. SampleBoot's README also says the unit <b>permanently records</b> that Developer Mode was ever switched on (unconfirmed by Akai). The LoadPin and 44.1 kHz changes are tracked as an open issue on Akai's own source repo. <a class="src" data-s="samplemods"></a><a class="src" data-s="sampleboot"></a><a class="src" data-s="openmpc"></a><a class="src" data-s="az0xIssue2"></a></div>
+        <div class="callout small rv"><b>Data-loss warnings from the READMEs</b>SampQOL: a failed project load can delete samples. Am MOD: beta Arrange data is dropped if stock firmware re-saves the project. Melodee 0.7.1 and older won't start on 1.4.0.8. No new bricks were documented between 26 Oct and 20 Dec.</div>
+        <div class="callout small rv"><b>December warnings</b>Developer Mode lets any computer on USB change every file with no password, so turn it off when you're done (SampQOL's warning). Knob FX load inside the MPC app with no crash isolation: if it crashes after a plugin scan, remove them all and add them back one at a time. GRIDZILLA R3 now refuses unknown SD plugins after security findings. SampQOL's features don't work in stock, so save before you leave the mod. Some samplemods downloads have been pulled. <a class="src" data-s="awesomeCrash"></a><a class="src" data-s="sampqol"></a><a class="src" data-s="gridzilla"></a></div>
       </section>
 
       <section id="risk" class="section">
@@ -428,11 +456,11 @@ python3 -c "import gzip,sys;print(gzip.open(sys.argv[1]).read()[:1200].decode('u
       <section id="hwmods" class="section">
         <div class="section-head"><span class="idx">4.13</span><h2 data-decrypt>Hardware mods &amp; accessories</h2></div>
         <div class="grid g3">
-          <div class="card rv"><h4>3D-printed stand / lid</h4><p class="small">A MakerWorld collection includes an "AKAI MPC SAMPLE – cover – raiser – stand" model. Check the comments for fit before printing. <a class="src" data-s="makerworld"></a></p></div>
+          <div class="card rv"><h4>3D-printed stand / lid</h4><p class="small">A MakerWorld collection includes an "AKAI MPC SAMPLE – cover – raiser – stand" model. Check the comments for fit before printing. Printables also has a stand that sits the Sample on an Arturia PolyBrute. <a class="src" data-s="makerworld"></a><a class="src" data-s="printStand"></a></p></div>
           <div class="card rv"><h4>MIDI adapters</h4><p class="small">You need <b>TRS Type A</b> ↔ 5-pin DIN. Label your adapters; Type B looks identical and won't work. <a class="src" data-s="minimidi"></a></p></div>
           <div class="card rv"><h4>Field power</h4><p class="small">Any USB-C power bank that holds 5 V / 2 A gets you hours past the internal battery. Some cable/source combos only charge while the unit is off. <a class="src" data-s="man13"></a></p></div>
           <div class="card rv"><h4>Silent mode</h4><p class="small">Plug anything into PHONES and the speaker mutes; headphone and line detect run on GPIO pins. <a class="src" data-s="labav"></a></p></div>
-          <div class="card rv"><h4>Sibling platform</h4><p class="small">MPC Sample shares inMusic's AZ0x OS with Denon/Engine DJ hardware. That scene has a Yocto BSP, QEMU emulation and test-launcher research, and its techniques often carry over. <a class="src" data-s="openaz0x"></a><a class="src" data-s="qengine"></a><a class="src" data-s="prime4"></a></p></div>
+          <div class="card rv"><h4>Sibling platform</h4><p class="small">MPC Sample shares inMusic's AZ0x OS with Denon/Engine DJ hardware. That scene has a Yocto BSP, QEMU emulation and test-launcher research, and its techniques carry over: QEngine, built for Engine OS, now boots the MPC Sample too. <a class="src" data-s="openaz0x"></a><a class="src" data-s="qengine"></a><a class="src" data-s="prime4"></a></p></div>
           <div class="card amber rv"><h4>Open call: teardown</h4><p class="small">No public battery-swap or full teardown photo guide found yet (Oct 2026). If you open one up, document the screws, battery connector and cell spec, and post it to the forum thread.</p></div>
         </div>
       </section>
