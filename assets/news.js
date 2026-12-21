@@ -31,7 +31,7 @@ MPC.NEWS = [
       { d: "2026-12-20", tag: "tool", t: "New directories to bookmark", b: "CUSTOM MPC catalogs 70 MPC Sample mods, awesome-mpc-sample is a curated list with a 1.4 SD-setup guide and a crash-fix doc (and links here), and the Open MPC catalog collects plugins. <a href=\"sources.html\">All on 05</a>.", s: ["custommpc", "awesome", "openmpcCat"] },
       { d: "2026-12-18", tag: "secret", t: "6 fresh secrets for 1.4", b: "Six parameters per custom effect, a clean copy before Flatten, copying one pad's notes to another sequence, switching a mod off by renaming one folder, screenshots with no SD card, and catching the autorun prompt. <a href=\"deep.html#fresh\">Fresh secrets on 03</a>.", s: ["synthtopiaGuides", "btbu14", "sunwarper14", "awesomeCrash"] },
       { d: "2026-12-17", tag: "press", t: "Year-end lists", b: "Attack named it in its Best Gear of 2026, MusicRadar lists it at #12 in Reverb's 2026 bestsellers, and Noise Harmony puts it first in its holiday gift guide. DJ Mag covered the user-built effects on 9 Dec.", s: ["attackBest", "mrReverb", "noiseharmony", "djmag14"] },
-      { d: "2026-12-21", tag: "video", t: "Holiday edition and new featured videos", b: "Snow, string lights and a 16-pad tree on page 01 until 6 January (tap the pads). Four new featured videos, including a full uncut session with a Sequential Fourm. Want a holiday flip? Tracklib has a list of Christmas instrumentals for sampling. <a href=\"#featured\">Watch</a>.", s: ["matrixFourm", "tracklibXmas", "microchopXmas"] }
+      { d: "2026-12-21", tag: "video", t: "Holiday edition and new featured videos", b: "Snow, string lights and a 16-pad tree on page 01 until 6 January (tap the pads). Four new featured videos, led by loopop's tour of firmware 1.4, the most-watched MPC Sample video of the past month. Want a holiday flip? Tracklib has a list of Christmas instrumentals for sampling. <a href=\"#featured\">Watch</a>.", s: ["vidLoopop14", "tracklibXmas", "microchopXmas"] }
     ]
   },
   {
@@ -75,7 +75,7 @@ MPC.NEWS = [
 /* Featured videos. id = YouTube video ID. First entry is shown large. Nine fills the grid (one big, eight small).
    Older views are rounded, read 2026-11-29 from search-result cards; the December picks have no count yet. */
 MPC.VIDEOS = [
-  { id: "dydr8onfQ5k", t: "Sequential Fourm + MPC Sample: Full Uncut Session", ch: "Retrothusiast", date: "Dec 2026", views: "", why: "New: a full uncut jam pairing the Sample with Sequential's analog poly." },
+  { id: "sA9RmpaC8bc", t: "v1.4 is here: Four Free Ways to Upgrade Akai's MPC Sample", ch: "loopop", date: "Nov 2026", views: "~71K views", why: "New: the most-watched MPC Sample video of the past month, a tour of 1.4, Knob FX and the first mods." },
   { id: "v4fTNV03Bqk", t: "I Tested The MPC Sample 1.4 Firmware So You Don't Have To", ch: "Ave Mcree", date: "Late 2026", views: "", why: "New: a hands-on run through everything firmware 1.4 added." },
   { id: "z-iufwscSiQ", t: "Melodee for the MPC Sample: 16 tracks, plug-ins and a looper", ch: "Keremimo", date: "Nov 2026", views: "", why: "New: the replacement OS from its own developer, with multisample kits and a 4-track looper." },
   { id: "OGM6jHJPWvw", t: "MPC Sample Beat, LIVE Guitar + Bass (Full Process)", ch: "Globe makes beats", date: "2026", views: "", why: "New: live guitar and bass recorded into the box, then the whole beat built around them." },
