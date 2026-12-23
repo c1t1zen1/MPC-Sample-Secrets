@@ -1,0 +1,21 @@
+# Generated when you rebuild (see README.md). Big, and every one comes back from the scripts.
+.venv/
+vo/.venv/
+__pycache__/
+*.blend1
+blender/promo.blend
+blender/previews/
+renders/
+out/broll/frames/
+out/hero/raw/
+overlay/frames/
+screens/display/
+screens/site/
+music/src/
+music/out/*.wav
+music/out/diag.png
+mix/*.wav
+vo/raw/*
+!vo/raw/vd_f_b_0.wav
+ref/*.jpg
+_*.jpg

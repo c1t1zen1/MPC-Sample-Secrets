@@ -1,0 +1,10 @@
+# Main tools (music, LCD, overlay, mix, stills, site capture). Python 3.12.
+#   uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python -r requirements.txt
+#   .venv/bin/playwright install chromium
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0
+pillow==13.0.0
+pyloudnorm==0.2.0
+matplotlib==3.11.2
+playwright==1.65.2

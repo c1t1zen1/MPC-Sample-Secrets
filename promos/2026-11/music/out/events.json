@@ -1,0 +1,5552 @@
+{
+ "fps": 30,
+ "duration": 30.0,
+ "sr": 48000,
+ "key": "F minor",
+ "hey_t": 29.1,
+ "sections": [
+  {
+   "id": "S0",
+   "name": "HOOK",
+   "t0": 0.0,
+   "t1": 1.8,
+   "bpm": 90,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "alt": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "f0": 0,
+   "f1": 54
+  },
+  {
+   "id": "S1",
+   "name": "HIP-HOP",
+   "t0": 1.8,
+   "t1": 7.133333,
+   "bpm": 90,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "alt": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "f0": 54,
+   "f1": 214
+  },
+  {
+   "id": "S2",
+   "name": "LO-FI",
+   "t0": 7.133333,
+   "t1": 10.333333,
+   "bpm": 75,
+   "color": [
+    0.71,
+    0.51,
+    1.0
+   ],
+   "alt": [
+    1.0,
+    0.55,
+    0.75
+   ],
+   "f0": 214,
+   "f1": 310
+  },
+  {
+   "id": "S3",
+   "name": "AMBIENT",
+   "t0": 10.333333,
+   "t1": 13.533333,
+   "bpm": 75,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "alt": [
+    0.3,
+    0.85,
+    1.0
+   ],
+   "f0": 310,
+   "f1": 406
+  },
+  {
+   "id": "S4",
+   "name": "GLITCH BASS",
+   "t0": 13.533333,
+   "t1": 17.533333,
+   "bpm": 120,
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "alt": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "f0": 406,
+   "f1": 526
+  },
+  {
+   "id": "S5",
+   "name": "DEEP HOUSE",
+   "t0": 17.533333,
+   "t1": 23.533333,
+   "bpm": 120,
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "alt": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "f0": 526,
+   "f1": 706
+  },
+  {
+   "id": "S6",
+   "name": "TECHNO",
+   "t0": 23.533333,
+   "t1": 27.266667,
+   "bpm": 128.57142857142858,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "alt": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "f0": 706,
+   "f1": 818
+  },
+  {
+   "id": "S7",
+   "name": "END CARD",
+   "t0": 27.266667,
+   "t1": 30.0,
+   "bpm": 90,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "alt": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "f0": 818,
+   "f1": 900
+  }
+ ],
+ "samples_used": {
+  "hiphop.kick": [
+   "BoomBap_90_Kick_03.wav",
+   "BoomBap_90_Kick_07.wav"
+  ],
+  "hiphop.snare": [
+   "BoomBap_90_Snare_01.wav",
+   "BoomBap_90_Snare_07.wav"
+  ],
+  "hiphop.hat": [
+   "BoomBap_90_HiHat_14.wav",
+   "BoomBap_90_HiHat_11.wav",
+   "BoomBap_90_HiHat_13.wav"
+  ],
+  "hiphop.ohat": [
+   "BoomBap_90_OpenHat_13.wav"
+  ],
+  "lofi.kick": [
+   "LofiDusty_80_Kick_01.wav"
+  ],
+  "lofi.snare": [
+   "LofiDusty_80_Snare_13.wav",
+   "LofiDusty_80_Snare_09.wav"
+  ],
+  "lofi.hat": [
+   "LofiDusty_80_HiHat_16.wav",
+   "LofiDusty_80_HiHat_15.wav"
+  ],
+  "lofi.chop": [
+   "LofiDusty_80_Chop_08.wav",
+   "LofiDusty_80_Chop_15.wav",
+   "LofiDusty_80_Chop_07.wav",
+   "LofiDusty_80_Chop_16.wav"
+  ],
+  "lofi.perc": [
+   "LofiDusty_80_Perc_05.wav",
+   "LofiDusty_80_Perc_10.wav"
+  ],
+  "house.kick": [
+   "DiscoFloor_120_Kick_01.wav"
+  ],
+  "house.clap": [
+   "DiscoFloor_120_Snare_02.wav"
+  ],
+  "house.hat": [
+   "DiscoFloor_120_HiHat_16.wav",
+   "DiscoFloor_120_HiHat_15.wav"
+  ],
+  "house.ohat": [
+   "DiscoFloor_120_OpenHat_11.wav"
+  ],
+  "house.shk": [
+   "DiscoFloor_120_Perc_16.wav"
+  ],
+  "house.cym": [
+   "DiscoFloor_120_Cymbal_04.wav"
+  ],
+  "techno.kick": [
+   "MatiereModPe_120_Kick_01.wav"
+  ],
+  "techno.kick2": [
+   "LinnElectro_110_Kick_02.wav"
+  ],
+  "techno.clap": [
+   "Miami808_128_Snare_06.wav"
+  ],
+  "techno.hat": [
+   "MatiereModPe_120_HiHat_16.wav",
+   "MatiereModPe_120_HiHat_14.wav"
+  ],
+  "techno.ohat": [
+   "MatiereModPe_120_OpenHat_13.wav"
+  ],
+  "techno.perc": [
+   "MatiereModPe_120_Perc_07.wav",
+   "MatiereModPe_120_Perc_05.wav",
+   "MatiereModPe_120_Perc_06.wav"
+  ],
+  "techno.tom": [
+   "MatiereModPe_120_Tom_09.wav"
+  ],
+  "glitch.snare": [
+   "UKGarage2Ste_132_Snare_02.wav"
+  ]
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "kind": "hover",
+   "who": "R",
+   "finger": "index",
+   "pad": 1,
+   "until": 1.8,
+   "section": "S0",
+   "frame": 0.0
+  },
+  {
+   "t": 0.0,
+   "kind": "ui",
+   "screen": "sample",
+   "value": "A01 \u00b7 KICK",
+   "section": "S0",
+   "frame": 0.0
+  },
+  {
+   "t": 1.8,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 1.0,
+   "who": "R",
+   "finger": "index",
+   "sound": "kick+impact",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.12,
+   "frame": 54.0
+  },
+  {
+   "t": 1.8,
+   "kind": "ui",
+   "screen": "seq",
+   "value": "SEQ 01 \u00b7 90 BPM",
+   "section": "S1",
+   "frame": 54.0
+  },
+  {
+   "t": 1.8,
+   "kind": "hover_end",
+   "who": "R",
+   "section": "S1",
+   "frame": 54.0
+  },
+  {
+   "t": 1.8,
+   "kind": "pad",
+   "pad": 13,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "keys",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.2,
+   "frame": 54.0
+  },
+  {
+   "t": 1.8,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 54.0
+  },
+  {
+   "t": 1.825,
+   "kind": "light",
+   "pad": 2,
+   "intensity": 0.8,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 54.75
+  },
+  {
+   "t": 1.85,
+   "kind": "light",
+   "pad": 5,
+   "intensity": 0.77,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 55.5
+  },
+  {
+   "t": 1.875,
+   "kind": "light",
+   "pad": 6,
+   "intensity": 0.74,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 56.25
+  },
+  {
+   "t": 1.9,
+   "kind": "light",
+   "pad": 3,
+   "intensity": 0.7100000000000001,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 57.0
+  },
+  {
+   "t": 1.925,
+   "kind": "light",
+   "pad": 7,
+   "intensity": 0.68,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 57.75
+  },
+  {
+   "t": 1.95,
+   "kind": "light",
+   "pad": 9,
+   "intensity": 0.65,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 58.5
+  },
+  {
+   "t": 1.975,
+   "kind": "light",
+   "pad": 4,
+   "intensity": 0.6200000000000001,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 59.25
+  },
+  {
+   "t": 2.0,
+   "kind": "light",
+   "pad": 10,
+   "intensity": 0.5900000000000001,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 60.0
+  },
+  {
+   "t": 2.025,
+   "kind": "light",
+   "pad": 8,
+   "intensity": 0.56,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 60.75
+  },
+  {
+   "t": 2.05,
+   "kind": "light",
+   "pad": 13,
+   "intensity": 0.53,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 61.5
+  },
+  {
+   "t": 2.075,
+   "kind": "light",
+   "pad": 11,
+   "intensity": 0.5,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 62.25
+  },
+  {
+   "t": 2.1,
+   "kind": "light",
+   "pad": 14,
+   "intensity": 0.4700000000000001,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 63.0
+  },
+  {
+   "t": 2.125,
+   "kind": "light",
+   "pad": 12,
+   "intensity": 0.44000000000000006,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 63.75
+  },
+  {
+   "t": 2.13333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 64.0
+  },
+  {
+   "t": 2.15,
+   "kind": "light",
+   "pad": 15,
+   "intensity": 0.41000000000000003,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 64.5
+  },
+  {
+   "t": 2.175,
+   "kind": "light",
+   "pad": 16,
+   "intensity": 0.38000000000000006,
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "section": "S1",
+   "frame": 65.25
+  },
+  {
+   "t": 2.46667,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 1.0,
+   "who": "L",
+   "finger": "index",
+   "sound": "snare",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.09,
+   "frame": 74.0
+  },
+  {
+   "t": 2.46667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 74.0
+  },
+  {
+   "t": 2.8,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 84.0
+  },
+  {
+   "t": 2.99,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 89.7
+  },
+  {
+   "t": 3.13333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 94.0
+  },
+  {
+   "t": 3.46667,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 104.0
+  },
+  {
+   "t": 3.46667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 104.0
+  },
+  {
+   "t": 3.8,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 1.0,
+   "who": "L",
+   "finger": "index",
+   "sound": "snare",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.09,
+   "frame": 114.0
+  },
+  {
+   "t": 3.8,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 114.0
+  },
+  {
+   "t": 4.13333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 124.0
+  },
+  {
+   "t": 4.32333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 129.7
+  },
+  {
+   "t": 4.46667,
+   "kind": "pad",
+   "pad": 14,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "keys",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.2,
+   "frame": 134.0
+  },
+  {
+   "t": 4.46667,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 134.0
+  },
+  {
+   "t": 4.46667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 134.0
+  },
+  {
+   "t": 4.8,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 144.0
+  },
+  {
+   "t": 5.13333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 1.0,
+   "who": "L",
+   "finger": "index",
+   "sound": "snare",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.09,
+   "frame": 154.0
+  },
+  {
+   "t": 5.13333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 154.0
+  },
+  {
+   "t": 5.46667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 164.0
+  },
+  {
+   "t": 5.63333,
+   "kind": "button",
+   "name": "Btn_STOP",
+   "who": "R",
+   "finger": "index",
+   "hold": 0.6667,
+   "section": "S1",
+   "frame": 169.0
+  },
+  {
+   "t": 5.65667,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 169.7
+  },
+  {
+   "t": 5.75333,
+   "kind": "button",
+   "name": "Btn_ERASE",
+   "who": "L",
+   "finger": "index",
+   "hold": 0.5467,
+   "section": "S1",
+   "frame": 172.6
+  },
+  {
+   "t": 5.8,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 174.0
+  },
+  {
+   "t": 5.83333,
+   "kind": "ui",
+   "screen": "screenshot",
+   "value": "SCREENSHOT SAVED",
+   "section": "S1",
+   "frame": 175.0
+  },
+  {
+   "t": 5.83333,
+   "kind": "flash",
+   "target": "Display",
+   "section": "S1",
+   "frame": 175.0
+  },
+  {
+   "t": 6.13333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 184.0
+  },
+  {
+   "t": 6.13333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 184.0
+  },
+  {
+   "t": 6.46667,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 1.0,
+   "who": "L",
+   "finger": "index",
+   "sound": "snare",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.09,
+   "frame": 194.0
+  },
+  {
+   "t": 6.46667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 194.0
+  },
+  {
+   "t": 6.8,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 204.0
+  },
+  {
+   "t": 6.99,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "hat",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 209.7
+  },
+  {
+   "t": 6.99,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.35,
+   "who": "L",
+   "finger": "index",
+   "sound": "ghost snare",
+   "section": "S1",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.09,
+   "frame": 209.7
+  },
+  {
+   "t": 7.13333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.9,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S2",
+   "color": [
+    0.71,
+    0.51,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 214.0
+  },
+  {
+   "t": 7.13333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.5,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S2",
+   "color": [
+    0.85,
+    0.75,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 214.0
+  },
+  {
+   "t": 7.13333,
+   "kind": "pad",
+   "pad": 15,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "keys",
+   "section": "S2",
+   "color": [
+    1.0,
+    0.55,
+    0.75
+   ],
+   "hold": 0.2,
+   "frame": 214.0
+  },
+  {
+   "t": 7.15333,
+   "kind": "button",
+   "name": "Btn_SHIFT",
+   "who": "L",
+   "finger": "thumb",
+   "hold": 0.85,
+   "section": "S2",
+   "frame": 214.6
+  },
+  {
+   "t": 7.53333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.5,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S2",
+   "color": [
+    0.85,
+    0.75,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 226.0
+  },
+  {
+   "t": 7.66333,
+   "kind": "button",
+   "name": "Btn_B3",
+   "who": "R",
+   "finger": "index",
+   "hold": 0.16,
+   "section": "S2",
+   "frame": 229.9
+  },
+  {
+   "t": 7.71333,
+   "kind": "ui",
+   "screen": "flatten",
+   "value": "FLATTEN PAD \u00b7 KNOB FX \u2192 A01",
+   "section": "S2",
+   "frame": 231.4
+  },
+  {
+   "t": 7.77333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.9,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S2",
+   "color": [
+    0.71,
+    0.51,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 233.2
+  },
+  {
+   "t": 7.93333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.8,
+   "who": "seq",
+   "finger": null,
+   "sound": "snare",
+   "section": "S2",
+   "color": [
+    1.0,
+    0.55,
+    0.75
+   ],
+   "hold": 0.09,
+   "frame": 238.0
+  },
+  {
+   "t": 7.93333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.5,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S2",
+   "color": [
+    0.85,
+    0.75,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 238.0
+  },
+  {
+   "t0": 8.13333,
+   "t1": 9.73333,
+   "kind": "knob",
+   "name": "Knob_K1",
+   "who": "R",
+   "deg_from": -20,
+   "deg_to": 50,
+   "section": "S2",
+   "frame": 244.0
+  },
+  {
+   "t": 8.13333,
+   "kind": "ui",
+   "screen": "knobfx",
+   "value": "TAPE DELAY \u00b7 FEEDBACK",
+   "section": "S2",
+   "frame": 244.0
+  },
+  {
+   "t": 8.33333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.5,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S2",
+   "color": [
+    0.85,
+    0.75,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 250.0
+  },
+  {
+   "t": 8.73333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.5,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S2",
+   "color": [
+    0.85,
+    0.75,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 262.0
+  },
+  {
+   "t": 8.73333,
+   "kind": "pad",
+   "pad": 16,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "keys",
+   "section": "S2",
+   "color": [
+    1.0,
+    0.55,
+    0.75
+   ],
+   "hold": 0.2,
+   "frame": 262.0
+  },
+  {
+   "t": 8.73333,
+   "kind": "pad",
+   "pad": 9,
+   "vel": 0.55,
+   "who": "L",
+   "finger": "middle",
+   "sound": "chop",
+   "section": "S2",
+   "color": [
+    0.71,
+    0.51,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 262.0
+  },
+  {
+   "t": 9.13333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.9,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S2",
+   "color": [
+    0.71,
+    0.51,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 274.0
+  },
+  {
+   "t": 9.13333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.5,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S2",
+   "color": [
+    0.85,
+    0.75,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 274.0
+  },
+  {
+   "t": 9.37333,
+   "kind": "pad",
+   "pad": 10,
+   "vel": 0.55,
+   "who": "L",
+   "finger": "index",
+   "sound": "chop",
+   "section": "S2",
+   "color": [
+    0.71,
+    0.51,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 281.2
+  },
+  {
+   "t": 9.53333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.8,
+   "who": "seq",
+   "finger": null,
+   "sound": "snare",
+   "section": "S2",
+   "color": [
+    1.0,
+    0.55,
+    0.75
+   ],
+   "hold": 0.09,
+   "frame": 286.0
+  },
+  {
+   "t": 9.53333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.5,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S2",
+   "color": [
+    0.85,
+    0.75,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 286.0
+  },
+  {
+   "t": 9.93333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.5,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S2",
+   "color": [
+    0.85,
+    0.75,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 298.0
+  },
+  {
+   "t": 9.93333,
+   "kind": "pad",
+   "pad": 9,
+   "vel": 0.55,
+   "who": "L",
+   "finger": "middle",
+   "sound": "chop",
+   "section": "S2",
+   "color": [
+    0.71,
+    0.51,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 298.0
+  },
+  {
+   "t": 10.33333,
+   "kind": "button",
+   "name": "Btn_16LEVELS",
+   "who": "R",
+   "finger": "index",
+   "hold": 1.2,
+   "section": "S3",
+   "frame": 310.0
+  },
+  {
+   "t": 10.33333,
+   "kind": "ui",
+   "screen": "sixteen",
+   "value": "16 LEVELS \u00b7 TUNE",
+   "section": "S3",
+   "frame": 310.0
+  },
+  {
+   "t0": 10.43333,
+   "t1": 11.33333,
+   "kind": "encoder",
+   "name": "Encoder",
+   "who": "R",
+   "finger": "thumb",
+   "deg_from": 0,
+   "deg_to": 75,
+   "section": "S3",
+   "frame": 313.0
+  },
+  {
+   "t": 10.43333,
+   "kind": "ui",
+   "screen": "scales",
+   "value": "CHROMATIC",
+   "index": 0,
+   "section": "S3",
+   "frame": 313.0
+  },
+  {
+   "t": 10.61333,
+   "kind": "ui",
+   "screen": "scales",
+   "value": "MAJOR",
+   "index": 1,
+   "section": "S3",
+   "frame": 318.4
+  },
+  {
+   "t": 10.79333,
+   "kind": "ui",
+   "screen": "scales",
+   "value": "DORIAN",
+   "index": 2,
+   "section": "S3",
+   "frame": 323.8
+  },
+  {
+   "t": 10.97333,
+   "kind": "ui",
+   "screen": "scales",
+   "value": "BLUES",
+   "index": 3,
+   "section": "S3",
+   "frame": 329.2
+  },
+  {
+   "t": 11.15333,
+   "kind": "ui",
+   "screen": "scales",
+   "value": "HIRAJOSHI",
+   "index": 4,
+   "section": "S3",
+   "frame": 334.6
+  },
+  {
+   "t": 11.33333,
+   "kind": "ui",
+   "screen": "scales",
+   "value": "PERSIAN",
+   "index": 5,
+   "section": "S3",
+   "frame": 340.0
+  },
+  {
+   "t": 11.53333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.52,
+   "who": "R",
+   "finger": "index",
+   "sound": "santur",
+   "section": "S3",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.1,
+   "frame": 346.0
+  },
+  {
+   "t": 11.73333,
+   "kind": "pad",
+   "pad": 5,
+   "vel": 0.52,
+   "who": "L",
+   "finger": "middle",
+   "sound": "santur",
+   "section": "S3",
+   "color": [
+    0.3,
+    0.85,
+    1.0
+   ],
+   "hold": 0.1,
+   "frame": 352.0
+  },
+  {
+   "t": 11.93333,
+   "kind": "pad",
+   "pad": 6,
+   "vel": 0.52,
+   "who": "L",
+   "finger": "middle",
+   "sound": "santur",
+   "section": "S3",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.1,
+   "frame": 358.0
+  },
+  {
+   "t": 12.13333,
+   "kind": "pad",
+   "pad": 7,
+   "vel": 0.52,
+   "who": "R",
+   "finger": "index",
+   "sound": "santur",
+   "section": "S3",
+   "color": [
+    0.3,
+    0.85,
+    1.0
+   ],
+   "hold": 0.1,
+   "frame": 364.0
+  },
+  {
+   "t": 12.33333,
+   "kind": "pad",
+   "pad": 6,
+   "vel": 0.52,
+   "who": "L",
+   "finger": "middle",
+   "sound": "santur",
+   "section": "S3",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.1,
+   "frame": 370.0
+  },
+  {
+   "t": 12.53333,
+   "kind": "pad",
+   "pad": 5,
+   "vel": 0.52,
+   "who": "L",
+   "finger": "middle",
+   "sound": "santur",
+   "section": "S3",
+   "color": [
+    0.3,
+    0.85,
+    1.0
+   ],
+   "hold": 0.1,
+   "frame": 376.0
+  },
+  {
+   "t": 12.73333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.52,
+   "who": "R",
+   "finger": "index",
+   "sound": "santur",
+   "section": "S3",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.1,
+   "frame": 382.0
+  },
+  {
+   "t": 12.93333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.52,
+   "who": "R",
+   "finger": "index",
+   "sound": "santur",
+   "section": "S3",
+   "color": [
+    0.3,
+    0.85,
+    1.0
+   ],
+   "hold": 0.1,
+   "frame": 388.0
+  },
+  {
+   "t": 13.13333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.6,
+   "who": "R",
+   "finger": "index",
+   "sound": "santur",
+   "section": "S3",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.1,
+   "frame": 394.0
+  },
+  {
+   "t": 13.53333,
+   "kind": "pad",
+   "pad": 5,
+   "vel": 0.5,
+   "who": "L",
+   "finger": "middle",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.18,
+   "frame": 406.0
+  },
+  {
+   "t": 13.53333,
+   "kind": "ui",
+   "screen": "boot",
+   "value": "SAMPLEBOOT \u00b7 SELECT OS",
+   "section": "S4",
+   "frame": 406.0
+  },
+  {
+   "t": 13.78333,
+   "kind": "pad",
+   "pad": 13,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.06,
+   "frame": 413.5
+  },
+  {
+   "t": 13.90833,
+   "kind": "pad",
+   "pad": 8,
+   "vel": 0.5,
+   "who": "R",
+   "finger": "middle",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.15,
+   "frame": 417.25
+  },
+  {
+   "t": 14.15833,
+   "kind": "pad",
+   "pad": 14,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.06,
+   "frame": 424.75
+  },
+  {
+   "t": 14.28333,
+   "kind": "pad",
+   "pad": 5,
+   "vel": 0.5,
+   "who": "L",
+   "finger": "middle",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.18,
+   "frame": 428.5
+  },
+  {
+   "t": 14.40833,
+   "kind": "pad",
+   "pad": 15,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.06,
+   "frame": 432.25
+  },
+  {
+   "t": 14.53333,
+   "kind": "pad",
+   "pad": 6,
+   "vel": 0.5,
+   "who": "L",
+   "finger": "index",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.18,
+   "frame": 436.0
+  },
+  {
+   "t": 14.53333,
+   "kind": "ui",
+   "screen": "boot",
+   "value": "DOOM \u00b7 MELODEE \u00b7 RHYTHMER",
+   "section": "S4",
+   "frame": 436.0
+  },
+  {
+   "t": 14.65833,
+   "kind": "pad",
+   "pad": 16,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.06,
+   "frame": 439.75
+  },
+  {
+   "t": 14.78333,
+   "kind": "pad",
+   "pad": 5,
+   "vel": 0.5,
+   "who": "L",
+   "finger": "middle",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.15,
+   "frame": 443.5
+  },
+  {
+   "t": 14.90833,
+   "kind": "pad",
+   "pad": 7,
+   "vel": 0.5,
+   "who": "R",
+   "finger": "index",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.15,
+   "frame": 447.25
+  },
+  {
+   "t": 15.03333,
+   "kind": "pad",
+   "pad": 13,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.06,
+   "frame": 451.0
+  },
+  {
+   "t": 15.15833,
+   "kind": "pad",
+   "pad": 14,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.06,
+   "frame": 454.75
+  },
+  {
+   "t": 15.28333,
+   "kind": "pad",
+   "pad": 6,
+   "vel": 0.5,
+   "who": "L",
+   "finger": "index",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.18,
+   "frame": 458.5
+  },
+  {
+   "t": 15.40833,
+   "kind": "pad",
+   "pad": 15,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.06,
+   "frame": 462.25
+  },
+  {
+   "t": 15.53333,
+   "kind": "pad",
+   "pad": 5,
+   "vel": 0.5,
+   "who": "L",
+   "finger": "middle",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.18,
+   "frame": 466.0
+  },
+  {
+   "t": 15.53333,
+   "kind": "ui",
+   "screen": "sdk",
+   "value": "KNOB FX SDK \u00b7 DEV MODE \u00b7 SSH",
+   "section": "S4",
+   "frame": 466.0
+  },
+  {
+   "t": 15.78333,
+   "kind": "pad",
+   "pad": 16,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.06,
+   "frame": 473.5
+  },
+  {
+   "t": 15.90833,
+   "kind": "pad",
+   "pad": 8,
+   "vel": 0.5,
+   "who": "R",
+   "finger": "middle",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.15,
+   "frame": 477.25
+  },
+  {
+   "t": 16.15833,
+   "kind": "pad",
+   "pad": 13,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.06,
+   "frame": 484.75
+  },
+  {
+   "t": 16.28333,
+   "kind": "pad",
+   "pad": 5,
+   "vel": 0.5,
+   "who": "L",
+   "finger": "middle",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.18,
+   "frame": 488.5
+  },
+  {
+   "t": 16.40833,
+   "kind": "pad",
+   "pad": 14,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.06,
+   "frame": 492.25
+  },
+  {
+   "t": 16.53333,
+   "kind": "pad",
+   "pad": 6,
+   "vel": 0.5,
+   "who": "L",
+   "finger": "index",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.18,
+   "frame": 496.0
+  },
+  {
+   "t": 16.53333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.4,
+   "who": "seq",
+   "finger": null,
+   "sound": "roll",
+   "section": "S4",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.05,
+   "frame": 496.0
+  },
+  {
+   "t": 16.78333,
+   "kind": "pad",
+   "pad": 5,
+   "vel": 0.5,
+   "who": "L",
+   "finger": "middle",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.15,
+   "frame": 503.5
+  },
+  {
+   "t": 16.78333,
+   "kind": "pad",
+   "pad": 15,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.06,
+   "frame": 503.5
+  },
+  {
+   "t": 16.78333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.46,
+   "who": "seq",
+   "finger": null,
+   "sound": "roll",
+   "section": "S4",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.05,
+   "frame": 503.5
+  },
+  {
+   "t": 16.90833,
+   "kind": "pad",
+   "pad": 7,
+   "vel": 0.5,
+   "who": "R",
+   "finger": "index",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.15,
+   "frame": 507.25
+  },
+  {
+   "t": 16.90833,
+   "kind": "pad",
+   "pad": 16,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.06,
+   "frame": 507.25
+  },
+  {
+   "t": 17.03333,
+   "kind": "pad",
+   "pad": 13,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.06,
+   "frame": 511.0
+  },
+  {
+   "t": 17.03333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.52,
+   "who": "seq",
+   "finger": null,
+   "sound": "roll",
+   "section": "S4",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.05,
+   "frame": 511.0
+  },
+  {
+   "t": 17.15833,
+   "kind": "pad",
+   "pad": 14,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "glitch",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.06,
+   "frame": 514.75
+  },
+  {
+   "t": 17.15833,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.58,
+   "who": "seq",
+   "finger": null,
+   "sound": "roll",
+   "section": "S4",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.05,
+   "frame": 514.75
+  },
+  {
+   "t": 17.28333,
+   "kind": "pad",
+   "pad": 6,
+   "vel": 0.5,
+   "who": "L",
+   "finger": "index",
+   "sound": "bass",
+   "section": "S4",
+   "color": [
+    0.22,
+    0.88,
+    0.54
+   ],
+   "hold": 0.18,
+   "frame": 518.5
+  },
+  {
+   "t": 17.28333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.64,
+   "who": "seq",
+   "finger": null,
+   "sound": "roll",
+   "section": "S4",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.05,
+   "frame": 518.5
+  },
+  {
+   "t": 17.34583,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.7,
+   "who": "seq",
+   "finger": null,
+   "sound": "roll",
+   "section": "S4",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.05,
+   "frame": 520.375
+  },
+  {
+   "t": 17.40833,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.76,
+   "who": "seq",
+   "finger": null,
+   "sound": "roll",
+   "section": "S4",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.05,
+   "frame": 522.25
+  },
+  {
+   "t": 17.43958,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.82,
+   "who": "seq",
+   "finger": null,
+   "sound": "roll",
+   "section": "S4",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.05,
+   "frame": 523.187
+  },
+  {
+   "t": 17.47083,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.88,
+   "who": "seq",
+   "finger": null,
+   "sound": "roll",
+   "section": "S4",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.05,
+   "frame": 524.125
+  },
+  {
+   "t": 17.50208,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.94,
+   "who": "seq",
+   "finger": null,
+   "sound": "roll",
+   "section": "S4",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.05,
+   "frame": 525.062
+  },
+  {
+   "t": 17.53333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 526.0
+  },
+  {
+   "t": 17.53333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 526.0
+  },
+  {
+   "t": 17.53333,
+   "kind": "light",
+   "pad": 5,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 526.0
+  },
+  {
+   "t": 17.53333,
+   "kind": "ui",
+   "screen": "seq",
+   "value": "SEQ 04 \u00b7 120 BPM",
+   "section": "S5",
+   "frame": 526.0
+  },
+  {
+   "t": 17.66833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 530.05
+  },
+  {
+   "t": 17.78333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 533.5
+  },
+  {
+   "t": 17.78333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 533.5
+  },
+  {
+   "t": 17.90833,
+   "kind": "light",
+   "pad": 6,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 537.25
+  },
+  {
+   "t": 17.90833,
+   "kind": "pad",
+   "pad": 11,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "index",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 537.25
+  },
+  {
+   "t": 17.91833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 537.55
+  },
+  {
+   "t": 18.03333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 541.0
+  },
+  {
+   "t": 18.03333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.72,
+   "who": "L",
+   "finger": "index",
+   "sound": "clap",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 541.0
+  },
+  {
+   "t": 18.03333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 541.0
+  },
+  {
+   "t": 18.16833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 545.05
+  },
+  {
+   "t": 18.28333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 548.5
+  },
+  {
+   "t": 18.28333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 548.5
+  },
+  {
+   "t": 18.28333,
+   "kind": "light",
+   "pad": 7,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 548.5
+  },
+  {
+   "t": 18.28333,
+   "kind": "pad",
+   "pad": 11,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "middle",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 548.5
+  },
+  {
+   "t": 18.40833,
+   "kind": "light",
+   "pad": 8,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 552.25
+  },
+  {
+   "t": 18.41833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 552.55
+  },
+  {
+   "t": 18.53333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 556.0
+  },
+  {
+   "t": 18.53333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 556.0
+  },
+  {
+   "t": 18.66833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 560.05
+  },
+  {
+   "t": 18.78333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 563.5
+  },
+  {
+   "t": 18.78333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 563.5
+  },
+  {
+   "t": 18.78333,
+   "kind": "light",
+   "pad": 5,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 563.5
+  },
+  {
+   "t": 18.78333,
+   "kind": "pad",
+   "pad": 12,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "index",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 563.5
+  },
+  {
+   "t": 18.91833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 567.55
+  },
+  {
+   "t": 19.03333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 571.0
+  },
+  {
+   "t": 19.03333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.72,
+   "who": "L",
+   "finger": "index",
+   "sound": "clap",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 571.0
+  },
+  {
+   "t": 19.03333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 571.0
+  },
+  {
+   "t": 19.15833,
+   "kind": "light",
+   "pad": 6,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 574.75
+  },
+  {
+   "t": 19.15833,
+   "kind": "pad",
+   "pad": 11,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "middle",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 574.75
+  },
+  {
+   "t": 19.16833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 575.05
+  },
+  {
+   "t": 19.28333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 578.5
+  },
+  {
+   "t": 19.28333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 578.5
+  },
+  {
+   "t": 19.28333,
+   "kind": "light",
+   "pad": 7,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 578.5
+  },
+  {
+   "t": 19.41833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 582.55
+  },
+  {
+   "t": 19.53333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 586.0
+  },
+  {
+   "t": 19.53333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 586.0
+  },
+  {
+   "t": 19.53333,
+   "kind": "light",
+   "pad": 5,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 586.0
+  },
+  {
+   "t": 19.66833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 590.05
+  },
+  {
+   "t": 19.78333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 593.5
+  },
+  {
+   "t": 19.78333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 593.5
+  },
+  {
+   "t": 19.90833,
+   "kind": "light",
+   "pad": 6,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 597.25
+  },
+  {
+   "t": 19.90833,
+   "kind": "pad",
+   "pad": 12,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "index",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 597.25
+  },
+  {
+   "t": 19.91833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 597.55
+  },
+  {
+   "t": 20.03333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 601.0
+  },
+  {
+   "t": 20.03333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.72,
+   "who": "L",
+   "finger": "index",
+   "sound": "clap",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 601.0
+  },
+  {
+   "t": 20.03333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 601.0
+  },
+  {
+   "t": 20.16833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 605.05
+  },
+  {
+   "t": 20.28333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 608.5
+  },
+  {
+   "t": 20.28333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 608.5
+  },
+  {
+   "t": 20.28333,
+   "kind": "light",
+   "pad": 7,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 608.5
+  },
+  {
+   "t": 20.28333,
+   "kind": "pad",
+   "pad": 12,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "middle",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 608.5
+  },
+  {
+   "t": 20.40833,
+   "kind": "light",
+   "pad": 8,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 612.25
+  },
+  {
+   "t": 20.41833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 612.55
+  },
+  {
+   "t": 20.53333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 616.0
+  },
+  {
+   "t": 20.53333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 616.0
+  },
+  {
+   "t": 20.66833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 620.05
+  },
+  {
+   "t": 20.78333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 623.5
+  },
+  {
+   "t": 20.78333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 623.5
+  },
+  {
+   "t": 20.78333,
+   "kind": "light",
+   "pad": 5,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 623.5
+  },
+  {
+   "t": 20.78333,
+   "kind": "pad",
+   "pad": 11,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "index",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 623.5
+  },
+  {
+   "t": 20.91833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 627.55
+  },
+  {
+   "t": 21.03333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 631.0
+  },
+  {
+   "t": 21.03333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.72,
+   "who": "L",
+   "finger": "index",
+   "sound": "clap",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 631.0
+  },
+  {
+   "t": 21.03333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 631.0
+  },
+  {
+   "t": 21.15833,
+   "kind": "light",
+   "pad": 6,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 634.75
+  },
+  {
+   "t": 21.15833,
+   "kind": "pad",
+   "pad": 12,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "middle",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 634.75
+  },
+  {
+   "t": 21.16833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 635.05
+  },
+  {
+   "t": 21.28333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 638.5
+  },
+  {
+   "t": 21.28333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 638.5
+  },
+  {
+   "t": 21.28333,
+   "kind": "light",
+   "pad": 7,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 638.5
+  },
+  {
+   "t": 21.41833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 642.55
+  },
+  {
+   "t": 21.53333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 646.0
+  },
+  {
+   "t": 21.53333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 646.0
+  },
+  {
+   "t": 21.53333,
+   "kind": "light",
+   "pad": 5,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 646.0
+  },
+  {
+   "t": 21.66833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 650.05
+  },
+  {
+   "t": 21.78333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 653.5
+  },
+  {
+   "t": 21.78333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 653.5
+  },
+  {
+   "t": 21.90833,
+   "kind": "light",
+   "pad": 6,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 657.25
+  },
+  {
+   "t": 21.90833,
+   "kind": "pad",
+   "pad": 15,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "index",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 657.25
+  },
+  {
+   "t": 21.91833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 657.55
+  },
+  {
+   "t": 22.03333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 661.0
+  },
+  {
+   "t": 22.03333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.72,
+   "who": "L",
+   "finger": "index",
+   "sound": "clap",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 661.0
+  },
+  {
+   "t": 22.03333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 661.0
+  },
+  {
+   "t": 22.16833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 665.05
+  },
+  {
+   "t": 22.28333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 668.5
+  },
+  {
+   "t": 22.28333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 668.5
+  },
+  {
+   "t": 22.28333,
+   "kind": "light",
+   "pad": 7,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 668.5
+  },
+  {
+   "t": 22.28333,
+   "kind": "pad",
+   "pad": 15,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "middle",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 668.5
+  },
+  {
+   "t": 22.40833,
+   "kind": "light",
+   "pad": 8,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 672.25
+  },
+  {
+   "t": 22.41833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 672.55
+  },
+  {
+   "t": 22.53333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 676.0
+  },
+  {
+   "t": 22.53333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 676.0
+  },
+  {
+   "t": 22.66833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 680.05
+  },
+  {
+   "t": 22.78333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 683.5
+  },
+  {
+   "t": 22.78333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 683.5
+  },
+  {
+   "t": 22.78333,
+   "kind": "light",
+   "pad": 5,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 683.5
+  },
+  {
+   "t": 22.78333,
+   "kind": "pad",
+   "pad": 16,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "index",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.69,
+    0.0
+   ],
+   "hold": 0.09,
+   "frame": 683.5
+  },
+  {
+   "t": 22.91833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 687.55
+  },
+  {
+   "t": 23.03333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.95,
+   "who": "L",
+   "finger": "middle",
+   "sound": "kick",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.16,
+    0.31
+   ],
+   "hold": 0.09,
+   "frame": 691.0
+  },
+  {
+   "t": 23.03333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.72,
+   "who": "L",
+   "finger": "index",
+   "sound": "clap",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 691.0
+  },
+  {
+   "t": 23.03333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 691.0
+  },
+  {
+   "t": 23.15833,
+   "kind": "light",
+   "pad": 6,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 694.75
+  },
+  {
+   "t": 23.15833,
+   "kind": "pad",
+   "pad": 15,
+   "vel": 0.8,
+   "who": "R",
+   "finger": "middle",
+   "sound": "stab",
+   "section": "S5",
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 694.75
+  },
+  {
+   "t": 23.16833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 695.05
+  },
+  {
+   "t": 23.28333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.55,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S5",
+   "color": [
+    1.0,
+    0.85,
+    0.5
+   ],
+   "hold": 0.09,
+   "frame": 698.5
+  },
+  {
+   "t": 23.28333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 698.5
+  },
+  {
+   "t": 23.28333,
+   "kind": "light",
+   "pad": 7,
+   "intensity": 0.55,
+   "color": [
+    0.12,
+    0.56,
+    0.9
+   ],
+   "section": "S5",
+   "frame": 698.5
+  },
+  {
+   "t": 23.41833,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.35,
+   "who": "seq",
+   "finger": null,
+   "sound": "shaker",
+   "section": "S5",
+   "color": [
+    0.9,
+    0.9,
+    1.0
+   ],
+   "hold": 0.09,
+   "frame": 702.55
+  },
+  {
+   "t": 23.53333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 1.0,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S6",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.09,
+   "frame": 706.0
+  },
+  {
+   "t": 23.53333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 706.0
+  },
+  {
+   "t": 23.65,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 709.5
+  },
+  {
+   "t": 23.76667,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S6",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "hold": 0.09,
+   "frame": 713.0
+  },
+  {
+   "t": 23.76667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 713.0
+  },
+  {
+   "t": 23.88333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 716.5
+  },
+  {
+   "t": 23.88333,
+   "kind": "pad",
+   "pad": 9,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "ping",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 716.5
+  },
+  {
+   "t": 24.0,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 1.0,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S6",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.09,
+   "frame": 720.0
+  },
+  {
+   "t": 24.0,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "clap",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 720.0
+  },
+  {
+   "t": 24.0,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 720.0
+  },
+  {
+   "t": 24.11667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 723.5
+  },
+  {
+   "t": 24.23333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S6",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "hold": 0.09,
+   "frame": 727.0
+  },
+  {
+   "t": 24.23333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 727.0
+  },
+  {
+   "t": 24.23333,
+   "kind": "pad",
+   "pad": 10,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "ping",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 727.0
+  },
+  {
+   "t": 24.35,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 730.5
+  },
+  {
+   "t": 24.46667,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 1.0,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S6",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.09,
+   "frame": 734.0
+  },
+  {
+   "t": 24.46667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 734.0
+  },
+  {
+   "t": 24.58333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 737.5
+  },
+  {
+   "t": 24.7,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S6",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "hold": 0.09,
+   "frame": 741.0
+  },
+  {
+   "t": 24.7,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 741.0
+  },
+  {
+   "t": 24.7,
+   "kind": "button",
+   "name": "Btn_MUTE",
+   "who": "R",
+   "finger": "index",
+   "hold": 0.12,
+   "section": "S6",
+   "frame": 741.0
+  },
+  {
+   "t": 24.7,
+   "kind": "ui",
+   "screen": "mute",
+   "value": "MUTE \u00b7 PAD A01",
+   "section": "S6",
+   "frame": 741.0
+  },
+  {
+   "t": 24.81667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 744.5
+  },
+  {
+   "t": 24.81667,
+   "kind": "pad",
+   "pad": 9,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "ping",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 744.5
+  },
+  {
+   "t": 24.875,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.6,
+   "who": "L",
+   "finger": "middle",
+   "sound": "mute",
+   "section": "S6",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.08,
+   "frame": 746.25
+  },
+  {
+   "t": 24.93333,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "clap",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 748.0
+  },
+  {
+   "t": 24.93333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 748.0
+  },
+  {
+   "t0": 24.93333,
+   "t1": 25.4,
+   "kind": "mute",
+   "pad": 1,
+   "section": "S6",
+   "frame": 748.0
+  },
+  {
+   "t": 25.05,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 751.5
+  },
+  {
+   "t": 25.16667,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S6",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "hold": 0.09,
+   "frame": 755.0
+  },
+  {
+   "t": 25.16667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 755.0
+  },
+  {
+   "t": 25.16667,
+   "kind": "pad",
+   "pad": 10,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "ping",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 755.0
+  },
+  {
+   "t": 25.28333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 758.5
+  },
+  {
+   "t": 25.37,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 0.8,
+   "who": "L",
+   "finger": "middle",
+   "sound": "unmute",
+   "section": "S6",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.08,
+   "frame": 761.1
+  },
+  {
+   "t": 25.4,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 1.0,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S6",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.09,
+   "frame": 762.0
+  },
+  {
+   "t": 25.4,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 762.0
+  },
+  {
+   "t": 25.43,
+   "kind": "button",
+   "name": "Btn_SHIFT",
+   "who": "L",
+   "finger": "thumb",
+   "hold": 0.3,
+   "section": "S6",
+   "frame": 762.9
+  },
+  {
+   "t": 25.51667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 765.5
+  },
+  {
+   "t": 25.51667,
+   "kind": "button",
+   "name": "Btn_PADFX",
+   "who": "L",
+   "finger": "index",
+   "hold": 0.12,
+   "section": "S6",
+   "frame": 765.5
+  },
+  {
+   "t": 25.51667,
+   "kind": "ui",
+   "screen": "flexbeat",
+   "value": "FLEX BEAT",
+   "section": "S6",
+   "frame": 765.5
+  },
+  {
+   "t0": 25.51667,
+   "t1": 27.26667,
+   "kind": "led",
+   "name": "Btn_PADFX",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "section": "S6",
+   "frame": 765.5
+  },
+  {
+   "t": 25.63333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S6",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "hold": 0.09,
+   "frame": 769.0
+  },
+  {
+   "t": 25.63333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 769.0
+  },
+  {
+   "t": 25.75,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 772.5
+  },
+  {
+   "t": 25.75,
+   "kind": "pad",
+   "pad": 9,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "ping",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 772.5
+  },
+  {
+   "t": 25.86667,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 1.0,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S6",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.09,
+   "frame": 776.0
+  },
+  {
+   "t": 25.86667,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "clap",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 776.0
+  },
+  {
+   "t": 25.86667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 776.0
+  },
+  {
+   "t": 25.98333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 779.5
+  },
+  {
+   "t": 26.1,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S6",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "hold": 0.09,
+   "frame": 783.0
+  },
+  {
+   "t": 26.1,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 783.0
+  },
+  {
+   "t": 26.1,
+   "kind": "pad",
+   "pad": 10,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "ping",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 783.0
+  },
+  {
+   "t": 26.21667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 786.5
+  },
+  {
+   "t": 26.33333,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 1.0,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S6",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.09,
+   "frame": 790.0
+  },
+  {
+   "t": 26.33333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 790.0
+  },
+  {
+   "t": 26.33333,
+   "kind": "pad",
+   "pad": 13,
+   "vel": 0.9,
+   "who": "L",
+   "finger": "index",
+   "sound": "flex 1/16",
+   "section": "S6",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.07,
+   "frame": 790.0
+  },
+  {
+   "t": 26.45,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 793.5
+  },
+  {
+   "t": 26.56667,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S6",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "hold": 0.09,
+   "frame": 797.0
+  },
+  {
+   "t": 26.56667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 797.0
+  },
+  {
+   "t": 26.56667,
+   "kind": "pad",
+   "pad": 14,
+   "vel": 0.9,
+   "who": "L",
+   "finger": "middle",
+   "sound": "flex 1/16",
+   "section": "S6",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.07,
+   "frame": 797.0
+  },
+  {
+   "t": 26.68333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 800.5
+  },
+  {
+   "t": 26.68333,
+   "kind": "pad",
+   "pad": 9,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "ping",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 800.5
+  },
+  {
+   "t": 26.8,
+   "kind": "pad",
+   "pad": 1,
+   "vel": 1.0,
+   "who": "seq",
+   "finger": null,
+   "sound": "kick",
+   "section": "S6",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.09,
+   "frame": 804.0
+  },
+  {
+   "t": 26.8,
+   "kind": "pad",
+   "pad": 2,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "clap",
+   "section": "S6",
+   "color": [
+    0.93,
+    0.91,
+    0.89
+   ],
+   "hold": 0.09,
+   "frame": 804.0
+  },
+  {
+   "t": 26.8,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 804.0
+  },
+  {
+   "t": 26.8,
+   "kind": "pad",
+   "pad": 13,
+   "vel": 0.9,
+   "who": "L",
+   "finger": "index",
+   "sound": "flex 1/32",
+   "section": "S6",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.07,
+   "frame": 804.0
+  },
+  {
+   "t": 26.91667,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 807.5
+  },
+  {
+   "t": 26.91667,
+   "kind": "pad",
+   "pad": 14,
+   "vel": 0.9,
+   "who": "L",
+   "finger": "middle",
+   "sound": "flex 1/32",
+   "section": "S6",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.07,
+   "frame": 807.5
+  },
+  {
+   "t": 26.96667,
+   "kind": "button",
+   "name": "Btn_STOP",
+   "who": "R",
+   "finger": "index",
+   "hold": 0.08,
+   "section": "S6",
+   "frame": 809.0
+  },
+  {
+   "t": 27.03333,
+   "kind": "pad",
+   "pad": 4,
+   "vel": 0.6,
+   "who": "seq",
+   "finger": null,
+   "sound": "open hat",
+   "section": "S6",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "hold": 0.09,
+   "frame": 811.0
+  },
+  {
+   "t": 27.03333,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 811.0
+  },
+  {
+   "t": 27.03333,
+   "kind": "pad",
+   "pad": 13,
+   "vel": 0.9,
+   "who": "L",
+   "finger": "index",
+   "sound": "flex 1/64",
+   "section": "S6",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.07,
+   "frame": 811.0
+  },
+  {
+   "t": 27.09167,
+   "kind": "pad",
+   "pad": 14,
+   "vel": 0.9,
+   "who": "L",
+   "finger": "middle",
+   "sound": "flex 1/64",
+   "section": "S6",
+   "color": [
+    1.0,
+    0.35,
+    0.12
+   ],
+   "hold": 0.07,
+   "frame": 812.75
+  },
+  {
+   "t": 27.15,
+   "kind": "pad",
+   "pad": 3,
+   "vel": 0.3,
+   "who": "seq",
+   "finger": null,
+   "sound": "hat",
+   "section": "S6",
+   "color": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "hold": 0.09,
+   "frame": 814.5
+  },
+  {
+   "t": 27.24667,
+   "kind": "button",
+   "name": "Btn_STOP",
+   "who": "R",
+   "finger": "index",
+   "hold": 0.1,
+   "section": "S6",
+   "frame": 817.4
+  },
+  {
+   "t": 27.26667,
+   "kind": "ui",
+   "screen": "stop",
+   "value": "ALL SOUND OFF",
+   "section": "S6",
+   "frame": 818.0
+  },
+  {
+   "t": 27.26667,
+   "kind": "alloff",
+   "section": "S6",
+   "frame": 818.0
+  },
+  {
+   "t": 27.66667,
+   "kind": "ui",
+   "screen": "endcard",
+   "value": "MPC SAMPLE SECRETS",
+   "section": "S7",
+   "frame": 830.0
+  },
+  {
+   "t": 29.1,
+   "kind": "pad",
+   "pad": 16,
+   "vel": 1.0,
+   "who": "R",
+   "finger": "index",
+   "sound": "hey",
+   "section": "S7",
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "hold": 0.12,
+   "frame": 873.0
+  },
+  {
+   "t": 29.13,
+   "kind": "light",
+   "pad": 15,
+   "intensity": 0.9,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 873.9
+  },
+  {
+   "t": 29.16,
+   "kind": "light",
+   "pad": 12,
+   "intensity": 0.87,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 874.8
+  },
+  {
+   "t": 29.19,
+   "kind": "light",
+   "pad": 11,
+   "intensity": 0.8400000000000001,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 875.7
+  },
+  {
+   "t": 29.22,
+   "kind": "light",
+   "pad": 14,
+   "intensity": 0.81,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 876.6
+  },
+  {
+   "t": 29.25,
+   "kind": "light",
+   "pad": 8,
+   "intensity": 0.78,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 877.5
+  },
+  {
+   "t": 29.28,
+   "kind": "light",
+   "pad": 10,
+   "intensity": 0.75,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 878.4
+  },
+  {
+   "t": 29.31,
+   "kind": "light",
+   "pad": 7,
+   "intensity": 0.72,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 879.3
+  },
+  {
+   "t": 29.34,
+   "kind": "light",
+   "pad": 13,
+   "intensity": 0.6900000000000001,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 880.2
+  },
+  {
+   "t": 29.37,
+   "kind": "light",
+   "pad": 4,
+   "intensity": 0.66,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 881.1
+  },
+  {
+   "t": 29.4,
+   "kind": "light",
+   "pad": 6,
+   "intensity": 0.63,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 882.0
+  },
+  {
+   "t": 29.43,
+   "kind": "light",
+   "pad": 3,
+   "intensity": 0.6000000000000001,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 882.9
+  },
+  {
+   "t": 29.46,
+   "kind": "light",
+   "pad": 9,
+   "intensity": 0.5700000000000001,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 883.8
+  },
+  {
+   "t": 29.49,
+   "kind": "light",
+   "pad": 5,
+   "intensity": 0.54,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 884.7
+  },
+  {
+   "t": 29.52,
+   "kind": "light",
+   "pad": 2,
+   "intensity": 0.51,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 885.6
+  },
+  {
+   "t": 29.55,
+   "kind": "light",
+   "pad": 1,
+   "intensity": 0.48000000000000004,
+   "color": [
+    0.89,
+    0.0,
+    0.17
+   ],
+   "section": "S7",
+   "frame": 886.5
+  }
+ ]
+}

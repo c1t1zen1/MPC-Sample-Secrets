@@ -1,0 +1,52 @@
+{
+ "L01": {
+  "t0": 0.22,
+  "t1": 1.36,
+  "text": "This box has secrets."
+ },
+ "L02": {
+  "t0": 2.02,
+  "t1": 3.87,
+  "text": "And Akai just opened the door."
+ },
+ "L03": {
+  "t0": 4.4,
+  "t1": 7.183,
+  "text": "New in one point four: Stop plus Erase. Instant screenshot."
+ },
+ "L04": {
+  "t0": 7.22,
+  "t1": 10.2,
+  "text": "Shift plus B3 flattens your effect, so you can stack another."
+ },
+ "L05": {
+  "t0": 10.4,
+  "t1": 13.481,
+  "text": "Hold Sixteen Levels and turn. Nineteen scales. Now you're in key."
+ },
+ "L06": {
+  "t0": 13.62,
+  "t1": 17.202,
+  "text": "Custom operating systems. DOOM. And Akai's own SDK."
+ },
+ "L07": {
+  "t0": 17.7,
+  "t1": 21.678,
+  "text": "It's all in MPC Sample Secrets, the living manual, updated every month."
+ },
+ "L08": {
+  "t0": 23.62,
+  "t1": 26.158,
+  "text": "A hundred and twenty-eight combos. Every one sourced."
+ },
+ "L09": {
+  "t0": 27.8,
+  "t1": 28.94,
+  "text": "Link in bio."
+ },
+ "HEY": {
+  "t0": 29.1,
+  "t1": 29.58,
+  "text": "Hey!"
+ }
+}
